@@ -1,0 +1,883 @@
+----- chunk 0 | help-center_bills-payment.html | 130 chars -----
+What types of credit cards are accepted ?
+Visa and MasterCard debit and credit. (Cards must be activated for online transactions).
+
+----- chunk 1 | help-center_bills-payment.html | 90 chars -----
+What browsers version do I need to have ?
+Microsoft Edge, Firefox, Safari or Google Chrome
+
+----- chunk 2 | help-center_bills-payment.html | 108 chars -----
+Is it really safe to use my credit card/payment information ?
+Yes our online payment gateway uses 3D Secure.
+
+----- chunk 3 | help-center_bills-payment.html | 76 chars -----
+Do I need to be signed-in to use the online payment ?
+No, you don’t need to.
+
+----- chunk 4 | help-center_bills-payment.html | 178 chars -----
+What happens In case of illegal activity such as Fraud and/or Financial Crimes?
+Customer has the right to object on fraudulent activities and if proven customer will be refunded.
+
+----- chunk 5 | help-center_bills-payment.html | 92 chars -----
+How long does it take for my bill to be processed?
+Your payment will be processed instantly.
+
+----- chunk 6 | help-center_bills-payment.html | 118 chars -----
+What services can I pay bills for?
+Mobile, Fixed, Internet Everywhere, ADSL/Fiber and Bait Al Aileh convergent offers.
+
+----- chunk 7 | help-center_bills-payment.html | 163 chars -----
+How can I confirm that a payment has been made?
+After the payment is confirmed and processed, a confirmation SMS will be sent by Orange and by the customer’s bank.
+
+----- chunk 8 | help-center_bills-payment.html | 128 chars -----
+What do I have to do to access the bill details online?
+You can access your bill details through Orange e-care (log in account).
+
+----- chunk 9 | help-center_bills-payment.html | 273 chars -----
+What if I’m not able to complete a transaction electronically?
+You can contact our Call Center by calling 1777 or 077700177 or contact us through Orange Live Chat or you can visit our Shops , if the transaction is declined by the issuer, then you need to contact your Bank.
+
+----- chunk 10 | help-center_bills-payment.html | 68 chars -----
+What is the minimum amount i can pay?
+The minimum amount is 5.0 JOD.
+
+----- chunk 11 | help-center_fiber-adsl.html | 141 chars -----
+Fiber and ADSL Need help with your Orange Jordan internet plans? Get expert online support today. Contact us now for personalized assistance!
+
+----- chunk 12 | help-center_fiber-adsl.html | 150 chars -----
+What is Orange Fiber?
+Orange Fiber is offering an Internet connection speed that’s up to 1000 megabits per second, along with a service like no other.
+
+----- chunk 13 | help-center_fiber-adsl.html | 232 chars -----
+What does it mean for me?
+Much faster speeds, making it more suitable for sharing Internet access in your household. Unlike standard broadband, the distance from your local telephone exchange doesn't determine the speed you can get.
+
+----- chunk 14 | help-center_fiber-adsl.html | 91 chars -----
+Who can get it?
+Our fiber broadband service is available to anyone in a fiber-enabled area.
+
+----- chunk 15 | help-center_fiber-adsl.html | 122 chars -----
+How long does it take to set up?
+If you're new to broadband your service should be up and running after 7-10 working days.
+
+----- chunk 16 | help-center_fiber-adsl.html | 101 chars -----
+Will I need a new router?
+Yes. A wireless fiber router is available for free with all fiber packages.
+
+----- chunk 17 | help-center_fiber-adsl.html | 171 chars -----
+What’s better … Fiber optic, ADSL or 4G?
+Fiber optic is the fastest Internet option available; it is not shared and provides far greater speeds to enhance your experience.
+
+----- chunk 18 | help-center_fiber-adsl.html | 132 chars -----
+If I switch my ADSL service to Orange fiber , do I get to keep my same phone number?
+Yes you can keep your fixed line number active.
+
+----- chunk 19 | help-center_fiber-adsl.html | 182 chars -----
+What is Orange Fiber Features?
+• High speed internet ( up to 1GB ) • Unlimited download capacity • Secured internet connection • Special experience when using all kind of application
+
+----- chunk 20 | help-center_fiber-adsl.html | 217 chars -----
+What's new in the Digital Voice service with fiber?
+With Fiber installation, the digital voice service will be activated on spot by connecting phone handset to the fiber box directly without any internal copper wiring
+
+----- chunk 21 | help-center_fiber-adsl.html | 103 chars -----
+Is my area covered with Digital Voice service?
+Yes. For fiber subscribers who don’t have home land line
+
+----- chunk 22 | help-center_fiber-adsl.html | 172 chars -----
+What type of phone handset I need to use with Digital Voice service?
+You can use any normal phone handset wired or wireless, excluding the very old rotary types of handsets
+
+----- chunk 23 | help-center_fiber-adsl.html | 70 chars -----
+Do I need to buy any especial equipment with Digital Voice service?
+No
+
+----- chunk 24 | help-center_fiber-adsl.html | 108 chars -----
+How much does Digital Voice service cost?
+It’s part of your Fiber monthly subscription with no extra charges
+
+----- chunk 25 | help-center_fiber-adsl.html | 251 chars -----
+What are the calls charges through Digital Voice service?
+Digital voice bundle includes free unlimited calls to any land line or mobile line in Jordan, in addition to 50 international destinations, for more details you can visit our fibers offers page
+
+----- chunk 26 | help-center_fiber-adsl.html | 151 chars -----
+Can I have Calling Line Identification Presentation (CLIP) with Digital Voice service?
+Yes, it’s included for free in the Digital voice service bundle.
+
+----- chunk 27 | help-center_fiber-adsl.html | 133 chars -----
+Can I subscribe to other supplementary services?
+Yes, you can add them through contacting our call center or visiting the Orange shop
+
+----- chunk 28 | help-center_fiber-adsl.html | 89 chars -----
+Is the quality of service effected by Fiber line speed for Digital Voice line?
+No effect.
+
+----- chunk 29 | help-center_fiber-adsl.html | 129 chars -----
+Can I have my old cancelled land line number to be used with Digital Voice line?
+Yes, you can if wasn’t used by other subscribers
+
+----- chunk 30 | help-center_fiber-adsl.html | 154 chars -----
+Can I use a security system alarm with the Digital Voice service?
+It works with a normal auto dialer that requires to generate a call with a voice message
+
+----- chunk 31 | help-center_fiber-adsl.html | 53 chars -----
+Can I use Fax service with Digital Voice service?
+Yes
+
+----- chunk 32 | help-center_fiber-adsl.html | 166 chars -----
+What are Orange ADSL features ?
+High speed Fixed & high quality Wireless use for all the family Unlimited download capacity Get three free e-mail addresses @orange.jo
+
+----- chunk 33 | help-center_fiber-adsl.html | 214 chars -----
+What is the difference between Orange Internet and Orange Internet+ offers ?
+Orange Internet+ is a bundle of ADSL and Fixed line offer "Alo unlimited" , Orange Internet is Only ADSL offer with No fixed line bundle.
+
+----- chunk 34 | help-center_fiber-adsl.html | 151 chars -----
+Can I control the content I can access via the Internet?
+Yes, you can block unwanted sites through a subscription to "family parental control" service.
+
+----- chunk 35 | help-center_fiber-adsl.html | 469 chars -----
+How can I benefit from parental control service?
+You can determine the scope of the control you want to perform on the nature of the content by selecting any of the following Services: - Global Level : subscription to this Service will be at the cost of 1JD/month and can be activated when you subscribe to any of our Offers. - Home user level: you can activate this level for 3JD and it will enable you to control and regulate the access to certain website and content
+
+----- chunk 36 | help-center_fiber-adsl.html | 181 chars -----
+Is there any commitment if i subscribe or change my old offer to one of the new offers?
+Yes, subscription/ migration to any of the ADSL offers is subjected to a one year commitment.
+
+----- chunk 37 | help-center_fiber-adsl.html | 208 chars -----
+How would I know that my monthly bill has been issued?
+The bills will be issued at the beginning of each month and will be sent to your Orange email , you will also receive an SMS notification on your mobile.
+
+----- chunk 38 | help-center_fiber-adsl.html | 142 chars -----
+How can I activate the e-mail from @ orange.jo?
+Your @ orange.jo mail will be activated automatically when you subscribe to any of ADSL offers
+
+----- chunk 39 | help-center_fiber-adsl.html | 139 chars -----
+How can i login to my e-mail?
+You can login to your mail box @ orange.jo by using the same user name and password for the ADSL connection .
+
+----- chunk 40 | help-center_fiber-adsl.html | 106 chars -----
+What is the modem type is it wireless or wired?
+It's a wireless device and is available with all packages.
+
+----- chunk 41 | help-center_fiber-adsl.html | 189 chars -----
+What is the available speeds for the ADSL offers?
+The available speed starts from 1 Mbps to 80Mpbs for Orange Internet & Orange Internet+. available internet speeds depend on area coverage.
+
+----- chunk 42 | help-center_fiber-adsl.html | 140 chars -----
+How can i get the ADSL offers ?
+By visiting one of our shops located all over the kingdom , calling 1214 ,or by ordering it through E- shop.
+
+----- chunk 43 | help-center_fiber-adsl.html | 95 chars -----
+What will happen to the old offers?
+The old offers will not be available any more for new sale.
+
+----- chunk 44 | help-center_fiber-adsl.html | 71 chars -----
+Can I get a Free Fixed line device with all Orange Internet+ offers?
+No
+
+----- chunk 45 | help-center_fiber-adsl.html | 205 chars -----
+Are there any setup fees for new installation or migration to Orange Internet & Orange Internet+ offers?
+Yes there are a setup & migration fees to Orange Internet and Orange Internet​+ 10 JD excluding tax.
+
+----- chunk 46 | help-center_international-roaming.html | 234 chars -----
+International and Roaming International and Roaming Need help with international and roaming services? Get expert online support. Contact us now for personalized assistance! And for more details you can visit the Roaming Services page
+
+----- chunk 47 | help-center_international-roaming.html | 1648 chars -----
+Roaming Data Bill Control
+What is Roaming Data Bill Control Feature (Anti-Bill shock)? Anti-Bill shock: It is a service which will protect you while roaming from having high bills from data roaming, by defining a specific limit on consumption. What is the default limit on consumption and if I can change it? The 500 JDs will be set as a default limit on consumption for all customers and customer can update it to any amount between 10 – 10,000 JDs , Via Max it application or by dialing *979# How can I get notified? You will be notified while reaching the following consumption limits: 50%, 75% and 99%, then you will be notified that the data usage is blocked and you should either buy Roaming data bundle or update the consumption limit value How can I deactivate my data roaming by using the roaming data bill control feature? Cutoff feature will be replaced by 0 JDs consumption limit value at Roaming Data Bill Control Feature (Anti-Bill shock) , VIA Dialing *979# How can I check the remaining amount of consumption limit and the validity? You can check the remaining amount of consumption limit and the validity Via Max it application or by dialing *979# When I have a roaming data bundle activated, will the roaming data bill control feature still be applied? No, Roaming Data Bill Control Feature (Anti-Bill shock) will be applied to the roaming consumption outside the bundle only Is the ABS service will reset automatically? For Pay Monthly it will be on the bill cycle date For Pay As You Go it will be at the beginning of each month How can I disable the roaming data bill control feature? Via Max it application or by dialing *979#
+
+----- chunk 48 | help-center_international-roaming.html | 3767 chars -----
+International Roaming
+What is the International Roaming? International Roaming Service allows you to use your mobile phone to make calls while abroad. You can make and receive calls, send and receive text messages (SMS) or surf the internet and download content. How can I subscribe to roaming the service? The service is active for all Pay as You Go customers. If you are a Pay Monthly customer, please visit one of our shops, as a deposit amount is required How can I make a call while roaming? Dial the phone number using the international format for the country you are calling (i.e. 0096277XXXXXXXX or +96277XXXXXXXXX) How can I send an SMS while roaming? Insert the mobile number using the international format in the “To” field (i.e. 0096277XXXXXX or +96277XXXXXX) How can I use internet while roaming? Turn on data roaming on your mobile and make sure that the access point name (APN) is: net.orange.jo How I can know the available roaming bundles per country? When you arrive at your destination you will receive SMS notifications regarding the available roaming bundles in the visited country. Or by visiting: https://oran.ge/2r7cAjq What shall I do before I travel? Make sure that the roaming service is activated on your line. All Orange Jordan Pay as you go (Prepaid) customers have active roaming service by default , but If you are a Pay Monthly customer, please visit one of our shops, as a deposit amount is required Check roaming services availability and roaming rates, bundles and offers in the country you are going to visit by following the link: https://internationalandroaming.orange.jo/roaming-services/roaming-map/ Make sure you have a compatible power adapter so you can charge your phone. We recommend that you take a World Travel Adaptor available in the local market that allows you to use your mobile charger anywhere around the world. Disable the auto-update option in Google Play or App Store Settings. If you are Pay as You Go or Cost Control customer, please make sure you have enough credit to use while roaming. Check your Anti-Bill Shock limit for data usage while roaming by dial *979#. What shall I do when I arrive at my destination? Switch on your mobile. In most cases, your mobile will automatically search for and register on a network. If not, check your phone’s user guide to find out how to search for a network manually. You will receive SMS notifications regarding roaming rates in the network you are roaming on, and about roaming special offers available in this country. Keep this SMS on your phone for further reference. When you purchase a roaming bundle, you will receive a confirmation SMS, as well as notifications of the completion of 50%, 75%, and 100% of your bundle. How I can save while roaming? Subscribe to one of the roaming bundles and offers available in the country you are traveling by dialing *777# or by visiting our website: https://internationalandroaming.orange.jo/roaming-services/ Turn off Automatic Updates. Some phones and computers have programs that automatically download updates and new versions once they are connected to the internet. Turn off automatic updates before you travel as they might consume a considerable volume of data. How I can know about the standard roaming tariff per service and country? When you arrive at your destination you will receive SMS notifications regarding roaming rates in the network you are roaming on. For detailed standard roaming tariffs please visit: https://internationalandroaming.orange.jo/roaming-services/roaming-map/ How I can contact the Call Center while roaming? You can Call Orange Jordan Call center using the international Format (00962777700177), and it will be charged as “Call to Jordan” based on the roaming country and operator
+
+----- chunk 49 | help-center_international-roaming.html | 1302 chars -----
+Arabia Passenger Bundles
+1) How can I subscribe to Arabia Passenger Bundles? Through Orange Max it mobile application Dial *963# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which Countries & operators can I use this service in? Country Operator Bahrain STC, Batelco Egypt Orange, Etisalat, Vodafone Iraq Asiacell , Zain Kuwait STC,Ooredoo * Oman Omantel*, Vodafone Qatar Vodafone,Ooredoo* Syria MTN , Syriatel United Arab Emirates Etisalat *, DU Yemen MTN 5) How can I check my bundle status? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *963# or visit one of Orange's shops 6) Can I buy more than one roaming bundle at the same time? Yes, you can activate a new bundle before your current one expires by dialing *963# 7) How I will be charged after all bundles consumed or expired? You will be charged based on standard roaming rates (For More Please Click here )
+
+----- chunk 50 | help-center_international-roaming.html | 1991 chars -----
+Europe and North America Passenger Bundles
+1) How can I subscribe to Europe and North America Passenger Bundles? How to subscribe: Through Orange Max it mobile application Dial *965# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? Country Operator Albania Vodafone Armenia TEAM Austria Magenta (T-Mobile) Belgium Orange Canada Bell, TELUS Croatia T-Mobile Cyprus Epic, Cyta, Primetel Czech Republic T-Mobile , Vodafone Denmark TDC Estonia Elisa , Tele2 Finland Elisa France Orange* Germany Telekom Deutschland, Vodafone Greece Cosmote*, Vodafone Hungary Telekom HU , Vodafone Italy Vodafone, TIM Ireland Eir, Epic Latvia Bite ,Tele2 Lithuania Bite , Tele2 Liechtenstein Salt Luxembourg Orange, Post Malta Epic Moldova Orange Netherlands T-Mobile, Vodafone , KPN * Poland Orange, T-Mobile Portugal NOS , Vodafone Romania Orange, Telekom , Vodafone Slovakia Orange, Telekom Spain Orange , Vodafone Sweden Tele2 Switzerland Swisscom*, Salt , Sunrise United Kingdom Vodafone, EE* United States of America T-Mobile (VoLTE Available), AT&T (VoLTE Users Only), Verizon* (VoLTE Users Only) 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *965# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *965# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charges based on standard roaming rates (For More Please Click here )
+
+----- chunk 51 | help-center_international-roaming.html | 1475 chars -----
+Asia Passenger Bundles
+1) How can I subscribe to Asia Passenger Bundles? Through Orange Max it mobile application Dial *967# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go and Cost Control subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? The Roaming Data Bundle is available in: Country Operator Australia Vodafone (Data Only) Bangladesh Robi China China Unicom Hong Kong HKT India Airtel Indonesia Telkomsel Japan Docomo (VoLTE User Only) Kazakhstan Beeline, Kcell New Zealand Vodafone Malaysia Maxis Pakistan Jazz Philippines Smart Singapore StarHub (VoLTE User Only) South Korea SK Telecom Thailand True Move Uzbekistan Beeline 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *967# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *967# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charged based on standard roaming rates (For More Please Click here )
+
+----- chunk 52 | help-center_international-roaming.html | 1113 chars -----
+Saudi Passenger Bundles
+1) How can I subscribe to Saudi Passenger Bundles? Through Orange Max it mobile application Dial *966# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? Saudi Arabia: STC and Mobily 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *966# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *966# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charged based on standard roaming rates (For More Please Click here )
+
+----- chunk 53 | help-center_international-roaming.html | 1130 chars -----
+Turkey Passenger Bundles
+1) How can I subscribe to Turkey Passenger Bundles? Through Orange Max it mobile application Dial *090# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? Turkey: Turkcell, Turk Telekom and Vodafone 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *090# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *090# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charged based on standard roaming rates (For More Please Click here )
+
+----- chunk 54 | help-center_international-roaming.html | 1117 chars -----
+Palestine Passenger Bundles
+1) How can I subscribe to Palestine Passenger Bundles? Through Orange Max it mobile application Dial *970# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? Palestine: Ooredoo and Jawwal 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *970# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *970# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charges based on standard roaming rates (For More Please Click here )
+
+----- chunk 55 | help-center_international-roaming.html | 1453 chars -----
+Africa Passenger Bundles
+1) How can I subscribe to Africa Passenger Bundles? Through Orange Max it mobile application Dial *964# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4)  Which Countries & operators can I use this service in? Tunisia: Orange Algeria: Djezzy Morocco: Orange Botswana: Orange Cameroon: Orange Central African Republic: Orange Democratic Republic of the Congo: Orange Guinea: Orange Guinea Bissau: Orange Ivory Coast: Orange Madagascar: Orange Mali: Orange Niger: Orange Reunion: Orange Senegal: Orange Ghana: Vodafone Mozambique: Vodacom Tanzania: Vodacom South Africa: Vodacom 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *964# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *964# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charges based on standard roaming rates (For More Please Click here )
+
+----- chunk 56 | help-center_international-roaming.html | 1107 chars -----
+Georgia Passenger Bundles
+1) How can I subscribe to Georgia Passenger Bundles? Through Orange Max it mobile application Dial *968# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? • Georgia: Geocell 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *968# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *968# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charges based on standard roaming rates (For More Please Click here )
+
+----- chunk 57 | help-center_international-roaming.html | 1152 chars -----
+Passenger call receiving Bundles
+1) How can I subscribe to Passenger call receiving Bundles? Through Orange Max it mobile application Dial *987# Or visit one of Orange's shops 2) What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance 3) Do I need to have roaming service activated? Yes 4) Which countries & operators are included in the bundle? The bundle is available worldwide in all operators 5) How can I check my bundle status? You can always inquire about roaming bundle expiry date and remaining balance by dialing *987# 6) Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires through Orange Max it mobile App, by dialing *987# or visit one of Orange's shops 7) How I will be charged after all bundles consumed or expired? You will be charged based on standard roaming rates For More Please Click here )
+
+----- chunk 58 | help-center_international-roaming.html | 1036 chars -----
+Inflight Passenger
+How can I subscribe to Inflight Passenger Bundle? Dial *976# Through Orange Max it mobile application Or visit one of Orange's shops What is the eligibility for subscription? All Orange Pay Monthly, pay as You Go & Cost Control customers are eligible. For pay monthly (Post-paid) and Cost Control subscribers, bundle subscription fee will be added to the monthly bill For Pay as You Go subscribers, bundle subscription will be deducted from the main balance Do I need to have roaming service activated? Yes Which operators can I use this service in? Aero Mobile How can I check my bundle status? You can always inquire about roaming bundle remaining volume via *976# Can I buy more than one roaming bundle at the same time? A new bundle can be activated before the current active one expires by dialing *976#, through Orange Max it mobile App, or visit one of Orange's shops How I will be charged after all bundles consumed or expired? You will be charges based on standard roaming rates (For More Please Click here )
+
+----- chunk 59 | help-center_international-roaming.html | 229 chars -----
+Discounted international rates
+To stay connected with family and friends, orange provides you the best discounted rates on international calls. To know more about offers with discounted rates, please visit https://oran.ge/3bBuXDV
+
+----- chunk 60 | help-center_international-roaming.html | 171 chars -----
+Weinak calling card
+Orange prepaid calling card (tax inclusive) that offers you best rates for international calls whether you are calling to a mobile phone or fixed line.
+
+----- chunk 61 | help-center_international-roaming.html | 279 chars -----
+CLIR ( Private number) :
+You care about your privacy and you don’t want everyone to know your number, now you can subscribe with your private number service. Orange offers you the ability to hide your number with the choice of monthly, weekly or daily subscription at a low cost.
+
+----- chunk 62 | help-center_international-roaming.html | 218 chars -----
+Missed Call Alert ( MCA) :
+Let you know all your incoming calls when your mobile is switched off or out of reach so that you will receive an SMS containing the caller’s number along with the date and time of each call.
+
+----- chunk 63 | help-center_international-roaming.html | 85 chars -----
+SIM card replacement :
+You can replace your SIM card by visiting any of Orange shops.
+
+----- chunk 64 | help-center_international-roaming.html | 237 chars -----
+Emergency Credit :
+Because we know how important it is for you to stay connected even when you are out of credit, we created SOS for you to make your important calls or get the services you need instantly even when you are out of credit.
+
+----- chunk 65 | help-center_international-roaming.html | 577 chars -----
+My Orange App:
+A secured self-care application for Orange mobile users, that offers our customers a personalized account management experience and allows them to: Check their credit balance Recharge their account or the account of a friend Manage their services & data bundles subscriptions Easy access to data and roaming bundles Migrate to the best offers Pay their bill through credit card Locate Orange shops through its GPS-enabled feature Keep them updated with the latest promotions, offers and services from Orange, helping them to get the most from the Orange universe
+
+----- chunk 66 | help-center_international-roaming.html | 750 chars -----
+important short codes
+Press *150* insert scratch card number and then # to refill your balance. Press *155# to check your balance and remaining bundles. Press *152# to know your renewal date and to renew your subscription before time ( renewal on demand) Press *777# to buy additional bundles. Press *156# to know your offer. Press *979# to control your out of bundle internet consumption. Press *115# to know your mobile number. Press *131# for “CLIR (private number)” service. Press *130# for “ Missed call Alert (MCA)” service. Press *606# for SOS credit ( emergency credit) service. Press *155*11# to check the remaining minutes to India Press *155*12# to check the remaining minutes to Bangladesh Press *565# to buy additional bundles for Egypt.
+
+----- chunk 67 | help-center_mobile-lines.html | 150 chars -----
+Mobile Lines Need help with your Orange Jordan mobile lines? Get expert online support for all your needs. Contact us now for personalized assistance!
+
+----- chunk 68 | help-center_mobile-lines.html | 198 chars -----
+What is Data carry over feature?
+Enjoy carrying over the remaining internet bundle from this month’s bundle to the next month only, with our data carry over feature when renewing on time or earlier.
+
+----- chunk 69 | help-center_mobile-lines.html | 275 chars -----
+Always-on data feature
+Always-on data is designed to give you peace of mind, giving you free access to the internet at a reduced speed once you use up all your internet bundles. You can restore full speed by renewing your subscription anytime or by buying an internet bundle.
+
+----- chunk 70 | help-center_mobile-lines.html | 166 chars -----
+Customer service
+Customer service is available 24/7 to answer all your questions by calling us on 1777 from Orange mobile numbers or on 0777700177 from other networks
+
+----- chunk 71 | help-center_mobile-lines.html | 277 chars -----
+CLIR ( Private number)
+You care about your privacy and you don’t want everyone to know your number, now you can subscribe with your private number service. Orange offers you the ability to hide your number with the choice of monthly, weekly or daily subscription at a low cost.
+
+----- chunk 72 | help-center_mobile-lines.html | 215 chars -----
+Missed Call Alert (MCA)
+let you know all your incoming calls when your mobile is switched off or out of reach so that you will receive an SMS containing the caller’s number along with the date and time of each call.
+
+----- chunk 73 | help-center_mobile-lines.html | 117 chars -----
+Internet settings on your handset
+You can get the settings to access the internet for your handset by dialing *140# .
+
+----- chunk 74 | help-center_mobile-lines.html | 82 chars -----
+SIM Card replacement
+You can replace your SIM card by visiting any of Orange shops
+
+----- chunk 75 | help-center_mobile-lines.html | 235 chars -----
+Emergency Credit
+Because we know how important it is for you to stay connected even when you are out of credit, we created SOS for you to make your important calls or get the services you need instantly even when you are out of credit.
+
+----- chunk 76 | help-center_mobile-lines.html | 576 chars -----
+My Orange App
+A secured self-care application for Orange mobile users, that offers our customers a personalized account management experience and allows them to: Check their credit balance Recharge their account or the account of a friend Manage their services & data bundles subscriptions Easy access to data and roaming bundles Migrate to the best offers Pay their bill through credit card Locate Orange shops through its GPS-enabled feature Keep them updated with the latest promotions, offers and services from Orange, helping them to get the most from the Orange universe
+
+----- chunk 77 | help-center_mobile-lines.html | 179 chars -----
+International call bundles
+Reduced calling rates available for many countries around the world. Press *413# to subscribe, inquire about your international calls bundle or balance.
+
+----- chunk 78 | help-center_mobile-lines.html | 230 chars -----
+Discounted international rates
+To stay connected with family and friends, orange provides you the best discounted rates on international calls . To know more about offers with discounted rates, please visit https://oran.ge/3bBuXDV
+
+----- chunk 79 | help-center_mobile-lines.html | 173 chars -----
+Weinak calling card
+Orange prepaid calling card ( tax inclusive ) that offers you best rates for international calls whether you are calling to a mobile phone or fixed line.
+
+----- chunk 80 | help-center_mobile-lines.html | 931 chars -----
+Important short codes
+•    Press *150* insert scratch card number and then #  to refill your balance. •    Press *155# to check your balance and remaining bundles. •    Press *152# to know your renewal date and to renew your subscription before time ( renewal on demand) •    Press *777# to buy additional bundles. •    Press *156# to know your offer. •    Press *200# to select your desired offer •    Press *979# to control your out of bundle internet consumption. •    Press *115# to know your mobile number. •    Press *131# for “CLIR (private number)” service. •    Press *130# for “ Missed call Alert (MCA)” service. •    Press *606#  for SOS credit ( emergency credit) service. •    Press *155*11# to check the remaining minutes to India •    Press *155*12# to check the remaining minutes to Bangladesh •    Press *565# to buy additional bundles for Egypt. •    Press *949# to unsubscribe from Dandana ring back tone service
+
+----- chunk 81 | help-center_mobile-lines.html | 110 chars -----
+How can I stop advertising messages (ADV messages)?
+Dial *112# on your mobile to block receiving ADV messages.
+
+----- chunk 82 | help-center_mobile-lines.html | 425 chars -----
+Easy steps to check your balance with Orange?
+Send the word "List" on WhatsApp to 0777700177 Select "Self-Services" Choose "Know Your Balance" If you want to know the balance of your line, choose "My Number", or the balance of another number, choose "Another Number," and write the desired line number Enter the verification number that will connect you Your main balance, calls and internet details are now available to you!
+
+----- chunk 83 | help-center_mobile-lines.html | 171 chars -----
+Discount on devices
+With pay monthly offers, you can enjoy discount on a wide range of 4G handsets based on monthly fees and commitment period **Terms and conditions apply
+
+----- chunk 84 | help-center_mobile-lines.html | 67 chars -----
+Golden Numbers
+With pay monthly offers, you can get a golden number
+
+----- chunk 85 | help-center_mobile-lines.html | 584 chars -----
+Flexible Minutes
+You can use flexible minutes to call other local networks and 45 international destinations (USA, Canada, Bangladesh, Brunei, India, Cyprus, Hong Kong, New Zealand, Finland, Brazil, Alaska, Hungary, Pakistan, Taiwan, Paraguay, Virgin Islands, Faro Iceland, Indonesia, Mariana Is. (Saipan), Martinique, Namibia, Netherland, Chile, Bermuda, American Samoa, Australia, China, Colombia, Denmark, Guam, Iceland, Ireland, Korea (South), Malaysia, Malta, Mexico, Mongolia, Norway, Peru, Romania, Slovak, Sweden, Hawaii, Singapore, & Puerto Rico) **Terms and conditions apply
+
+----- chunk 86 | help-center_mobile-lines.html | 150 chars -----
+Unlimited Internet Feature
+Once you finish your bundle you can browse unlimited internet at lower speeds (20 GB for maximum consumption) automatically
+
+----- chunk 87 | help-center_mobile-lines.html | 85 chars -----
+Data Carry Over
+You can benefit from a percentage of the remaining data automatically
+
+----- chunk 88 | help-center_mobile-lines.html | 125 chars -----
+Receiving Calls While Roaming
+You can receive calls while roaming for 10 piaster / minute after finishing the built in bundle
+
+----- chunk 89 | help-center_mobile-lines.html | 247 chars -----
+Important short codes
+•    *110# open Orange Fun Services •    *234# Download My Orange App •    *115# Know your mobile number •    *777# Check monthly bundles •    *131# “CLIR (private number) service •    *130# "Missed call Alert (MCA)" service.
+
+----- chunk 90 | help-center_mobile-lines.html | 110 chars -----
+How can I stop advertising messages (ADV messages)?
+Dial *112# on your mobile to block receiving ADV messages.
+
+----- chunk 91 | help-center_orange-money.html | 149 chars -----
+Orange Money Orange Money - Help Find help answers on Orange Money Service, visit our help center to get more information on using the Mobile Wallet.
+
+----- chunk 92 | help-center_orange-money.html | 995 chars -----
+How can I open an Orange Money wallet?
+It is now possible to open an Orange Money wallet free of charge while at home through self-registration and have your wallet activated automatically so that you can receive your salary, pay for your basic needs such as bread, medicine, and groceries, refill your Orange Prepaid lines, pay your Orange Postpaid bills and send and receive money easily. Through your mobile (self-registration): You can open your account by following the below steps: Download the app from the Google Play Store , Apple Store , or HUAWEI AppGallery directly to your mobile phone Create your profile using the self-registration on the mobile app Add your phone number and your personal information Take a picture of your ID (Front & Back) After that you will receive a SMS that Orange Money Wallet is created successfully Visit any of authorized Points of Sale or partners (full registration process) you need to fill the opening wallet form and provide the required documents
+
+----- chunk 93 | help-center_orange-money.html | 137 chars -----
+Who can open an Orange Money wallet?
+Anyone or any corporate with an active Jordanian mobile phone number can open an Orange Money wallet
+
+----- chunk 94 | help-center_orange-money.html | 180 chars -----
+Do I need a bank account to use Orange Money?
+Bank account is not required; all you need is an active Jordanian mobile phone number and valid ID, passport, document or corporate ID
+
+----- chunk 95 | help-center_orange-money.html | 82 chars -----
+Opening Orange Money wallet fees?
+Opening an Orange Money wallet is free of charge
+
+----- chunk 96 | help-center_orange-money.html | 428 chars -----
+What can I do with my wallet?
+Refill Orange prepaid accounts Pay Orange Postpaid bills Merchant Payment Access all eFAWATEERcom services “more than 200 billers” Send local and international money transfers Cash In / out through Orange shops, authorized points of sale, partners and Housing Bank ATM’s & all local ATMS’s Shop online and use your companion card while traveling Pay through the QR code Purchase Electronic Vouchers
+
+----- chunk 97 | help-center_orange-money.html | 439 chars -----
+Where can I Cash in to my wallet?
+Where can I Cash In to my wallet? Orange Money users can Cash In through: Orange shops Authorized Points of Sales Orange Money partners Selected Total Gas stations Cardless Cash In through Housing Bank ATM network Cardless Cash in through Jordan Kuwait Bank, Arab Bank, Cairo Amman Bank & Capital Bank ATMs Bank to wallet Cash In through eFAWATEERcom “Feed your Orange Money Wallet from your bank account”
+
+----- chunk 98 | help-center_orange-money.html | 91 chars -----
+Is there a minimum balance that I need to keep in my wallet?
+No minimum balance is required
+
+----- chunk 99 | help-center_orange-money.html | 340 chars -----
+How do I Cash Out money?
+Orange shops Authorized Points of Sale Orange Money partners Selected Total Gas stations Card & Cardless Cash Out through Housing Bank ATM network Cardless Cash out through Jordan Kuwait Bank, Arab Bank, Cairo Amman Bank & Capital Bank ATMs From any Local or International ATM using Orange Money Visa companion card
+
+----- chunk 100 | help-center_orange-money.html | 550 chars -----
+How do I transfer money from my wallet to another mobile wallet?
+Through Orange Money application: You need to login to your Orange Money app, and choose Money transfer, in the money transfer screen you will enter the mobile number that you want to transfer money to with the amount that you want to transfer and you can add any notes or remarks about this transfer after the transaction is done successfully you will receive an SMS with your transfer detail USSD menu (*999#) for Orange mobile customers only You need to follow the steps in the USSD
+
+----- chunk 101 | help-center_orange-money.html | 329 chars -----
+How long does it take to process my payments with Orange Money?
+Transactions are immediate. You will receive a notification SMS within seconds after each successful transaction with details of the transaction, including your new balance and you will be able to see them instantly in the your mini statement inside the application
+
+----- chunk 102 | help-center_orange-money.html | 168 chars -----
+Can I have more than one Orange Money wallet?
+You can open up to two mobile wallets per ID at most, provided that each mobile wallet is linked only to one mobile number
+
+----- chunk 103 | help-center_orange-money.html | 438 chars -----
+Is it safe to keep my money in my wallet?
+It is absolutely safe to keep your money in your wallet. In addition the central bank of Jordan keeps records of all transactions to prevent any fraud If you suspect that someone has identified your ID, change your password immediately through Orange Money application or contact our customer service center at 0777700141 or 1441 or at Orange Money customer care email orangemoney.care@orange.com
+
+----- chunk 104 | help-center_orange-money.html | 164 chars -----
+What happens to my wallet if I change my mobile number?
+You need to visit any of Orange shops and request to modify your mobile number and fill the form and sign it
+
+----- chunk 105 | help-center_orange-money.html | 124 chars -----
+How can I check my account balance?
+You can check your balance anytime through Orange Money mobile application and USSD menu
+
+----- chunk 106 | help-center_orange-money.html | 113 chars -----
+How is Orange Money regulated?
+Orange Money is a licensed payment service provider by the Central Bank of Jordan.
+
+----- chunk 107 | help-center_orange-money.html | 116 chars -----
+Can I access my account overseas?
+Yes, You can access your Orange Money wallet overseas and perform all transactions
+
+----- chunk 108 | help-center_orange-money.html | 246 chars -----
+What should I do if I accidently transfer money to the wrong number?
+Any transfer you make will be confirmed via an in App confirmation message before proceeding. Unfortunately, once you confirm the transaction, you cannot reclaim the amount sent
+
+----- chunk 109 | help-center_orange-money.html | 322 chars -----
+Do I need a smart phone to use Orange Money?
+All types of mobile devices support Orange Money. All you need is just an active mobile phone number. For smart phones you can download Orange Money Jordan application using the below links: IOS , Android For non-smart phones you can use the USSD menu *999# Orange numbers only
+
+----- chunk 110 | help-center_orange-money.html | 207 chars -----
+Is there a minimum limit for purchases, transfers, withdrawals, or deposits?
+To know more about the limits of purchases, transfers, withdrawals, or deposits please visit the Transactions Fees and Limits page
+
+----- chunk 111 | help-center_orange-money.html | 216 chars -----
+What should I do if I didn’t receive a notification after a purchase or transfer?
+Please call Orange Money customer service center to verify the transaction and we will try to help you by checking the transaction log
+
+----- chunk 112 | help-center_orange-money.html | 186 chars -----
+Can I close my wallet? How?
+Yes you can close your wallet by visiting any of our Orange shops, but first you need to Cash Out the wallet balance and then to fill out the termination form
+
+----- chunk 113 | help-center_orange-money.html | 332 chars -----
+Are there any monthly or yearly fees paid to keep my wallet open?
+No, there are no monthly or yearly fees, but you need to keep your wallet active by making any transaction, because if it stayed inactive for 1 year it will be frozen and changed to dormant automatically & the then you should pay a Frozen wallet fee 2 JD’s per month
+
+----- chunk 114 | help-center_orange-money.html | 426 chars -----
+Can I use my wallet if my phone number is disconnected?
+Yes you can use it, however, if you want to make a transaction that requires a One Time Password, your line must be active or at least receiving SMS . If you would like to switch to a new active line, you must visit any of our Orange shops in the kingdom to fill out a modification request to change the mobile number and the wallet be directly active on the new number.
+
+----- chunk 115 | help-center_orange-money.html | 306 chars -----
+What should I do if my mobile phone is lost or stolen?
+Please call the customer service center immediately at 0777700141 or 1441 or through any of our Orange shops to deactivate your wallet. Once you replaced the SIM you can reactivate the wallet by calling customer service center, or through Orange shops
+
+----- chunk 116 | help-center_orange-money.html | 51 chars -----
+Can I change the pin code for my companion card?
+No
+
+----- chunk 117 | help-center_orange-money.html | 260 chars -----
+Orange Money Partners:
+TOTAL UAE Exchange Saudi Exchange Hani Saudi Exchange Musharbash Exchange Khalil Al Rahman Exchange Abu Sheikha Exchange Alalami Exchange Zamzam Exchange Al Shorouq Exchange Jordan Post Al Fuais Exchange Almousa Exchange Sahloul Exchange
+
+----- chunk 118 | help-center_orange-money.html | 347 chars -----
+Can Orange Money customer connect the PayPal with Orange Money Visa Companion Card? and Can he transfer money from the PayPal account to Orange Money Visa companion card?
+Yes, Orange Money Visa Companion Card can be connected to PayPal account to make purchases. As for the transfer and the rest of the PAYPAL services currently are not available.
+
+----- chunk 119 | help-center_orange-money.html | 166 chars -----
+What will happen if the wallet is frozen/dormant and the balance is less than 2 JD’s?
+If the wallet balance is less than 2 JDs, the available amount will be deducted.
+
+----- chunk 120 | help-center_orange-money.html | 202 chars -----
+What happens if my wallet balance is zero and my wallet status is frozen/dormant? Will you deduct 2 JD's from my balance and make it negative?
+The deduction will only be applied to wallets with balances
+
+----- chunk 121 | help-center_orange-money.html | 114 chars -----
+Upon reactivating my wallet, how long would it last until it goes back to dormant?
+It will be renewed for one year
+
+----- chunk 122 | help-center_orange-money.html | 55 chars -----
+Would you stop deductions if I activated my wallet?
+Yes
+
+----- chunk 123 | help-center_orange-money.html | 186 chars -----
+Is the dormancy fees deduction made at the beginning of each month, or at the end?
+Deductions will begin on the next month after dormancy and it will take place on the 28th of each month
+
+----- chunk 124 | help-center_orange-money.html | 159 chars -----
+What is QR Payment?
+QR (Quick Response) Code is a new secured digital payment method provided by Orange Money that can read barcode by most smartphone cameras.
+
+----- chunk 125 | help-center_orange-money.html | 411 chars -----
+How to use QR?
+when reaching the cashier, your purchases will be calculated and then entering the total on a device, and then creating a QR code, after that through Orange Money application on the mobile press on “Transactions by QR code” and scan the QR code on the cashier device and then The required amount will appear on the mobile with full transaction details for approval and completion of the purchase.
+
+----- chunk 126 | help-center_orange-money.html | 143 chars -----
+Where Can I use QR?
+You can use QR payment at all of Orange shops, to check our list of shops, please follow this link: https://oran.ge/2L4KTTX
+
+----- chunk 127 | help-center_orange-money.html | 66 chars -----
+Is QR payment service free of charge?
+QR service is free of charge
+
+----- chunk 128 | help-center_orange-money.html | 136 chars -----
+How can I get technical support?
+Our customer service agents are ready to serve you, please call 1441 or 0777700141 for more information
+
+----- chunk 129 | help-center_orange-money.html | 138 chars -----
+What is CliQ?
+CliQ is a system for instant payments. It is owned and operated by JoPACC. The system enables the instant transfer of money.
+
+----- chunk 130 | help-center_orange-money.html | 166 chars -----
+Who can benefit from CliQ services?
+Currently, Orange Money clients and selected banks clients which are connected on the system can benefit from the system services.
+
+----- chunk 131 | help-center_orange-money.html | 124 chars -----
+What is the maximum limit for CliQ transfers per day?
+We apply the same local transfers limit, which is 10 transfers per day
+
+----- chunk 132 | help-center_orange-money.html | 121 chars -----
+Is there any fee applied to CliQ transfers?
+To know the Cliq transfer fees, please visit Transaction Fees and Limits page
+
+----- chunk 133 | help-center_orange-money.html | 452 chars -----
+How Can I create new Alias?
+First, please update Orange Money wallet application through the App Store, Google Play or Huawei app Gallery, and then log in to your wallet. Login into Orange Money Wallet Then click on “CliQ” in the side menu Then you can add an Alias either in alphanumeric or email format Then tap on “Add” You can add up to 5 Aliases and you can set the desired Alias to be as default sender You can also delete and suspend the aliases
+
+----- chunk 134 | help-center_orange-money.html | 316 chars -----
+How to use the CliQ service?
+First, please update Orange Money wallet application through the App Store, Google Play or Huawei app Gallery, and then log in to your wallet. Choose (Money Transfer) Enter the receiver CliQ Alias name of the (the Alias name of the receiver bank or the mobile wallet) Then press Transfer
+
+----- chunk 135 | help-center_orange-money.html | 988 chars -----
+How can I send money internationally through my Orange Money Wallet?
+You can send money internationally from Orange Money wallet by following the below steps: Login to Orange Money Wallet Click on International Money Transfer Click on “Send” Then add recipient: Add the money transfer recipient Fill the Transfer details: Add the transfer details which includes (recipient Country, receiving method, transfer method, amount, Currency and other information) Fill the recipient information: Add the transfer recipient information which includes (full name, phone number, nationality, address, relationship with the recipient & purpose of the transaction) Review and confirm screen: Review the transfer amount before sending And after reading and accepting the terms and conditions you can confirm and transfer the money And when you finish you will see the Transfer Reference Number in which you can copy or share with the recipient Then you will receive an SMS with the transaction details
+
+----- chunk 136 | help-center_orange-money.html | 122 chars -----
+To Which countries can I send and receive money?
+You can send and receive money internationally to more than 200 countries
+
+----- chunk 137 | help-center_orange-money.html | 211 chars -----
+How much money can I Send and Receive?
+Based on The Central Bank of Jordan, the maximum monthly limit for the total value of outgoing and incoming international transfers should not exceed 5,000 Jordanian Dinars
+
+----- chunk 138 | help-center_orange-money.html | 289 chars -----
+How do I know if the transfer had been approved?
+You can check the status of your transfers anytime in the app by following the below steps: Login to Orange Money Jordan Application Choose “International Transfers” Choose “Transaction History” And then you can check the status of transfer
+
+----- chunk 139 | help-center_orange-money.html | 48 chars -----
+Can I cancel an International Money transfer?
+No
+
+----- chunk 140 | help-center_orange-money.html | 140 chars -----
+Can I get a receipt for my trasaction?
+Our receipts are electronic; you can download and share your transactions through your mini statement
+
+----- chunk 141 | help-center_orange-money.html | 146 chars -----
+Can I send Money to a bank account?
+Yes, you can send money to the recipient’s Bank Account if this option is supported in the recipient’s country
+
+----- chunk 142 | help-center_orange-money.html | 429 chars -----
+How can I collect the money to my wallet?
+You can receive money internationally to your Orange Money wallet by following the below steps: Choose “International Transfers” Click on Receive Then you should enter the transaction number (which was provided by the sender abroad) to retrieve transaction details and after your confirmation, the transferred amount will be collected and transferred to your Orange Money wallet securely
+
+----- chunk 143 | help-center_orange-money.html | 123 chars -----
+How much dose it cost to send money internationally?
+Transfer fees depend on the recipient’s country and the transfer value
+
+----- chunk 144 | help-center_orange-money.html | 282 chars -----
+What additional tips should I keep in mind?
+Always make sure you know who you are sending money to Discontinue a call if a caller coaches you to respond to questions asked by Western Union Security is everyone's responsibility. Stay informed. stay well informed of new fraud trends.
+
+----- chunk 145 | help-center_orange-money.html | 190 chars -----
+what is the minimum amount that you can cash in into your wallet from your bank account?
+The minimum amount that you can cash in into your wallet through eFAWATEERcom bank to wallet is 5 JDs
+
+----- chunk 146 | help-center_orange-money.html | 188 chars -----
+What are Electronic Vouchers?
+Electronic Vouchers are prepaid cards that contain a specific amount of money that anyone can buy to download favorite applications, games, videos or content.
+
+----- chunk 147 | help-center_orange-money.html | 144 chars -----
+How can I pay for Electronic Vouchers I buy from Orange Money?
+You can pay for the Electronic Vouchers directly through your Orange Money wallet
+
+----- chunk 148 | help-center_orange-money.html | 1086 chars -----
+How can I purchase my favorite Electronic Vouchers from Orange Money wallet?
+You can purchase your favorite Electronic Vouchers from Orange Money wallet by following the below steps: Login to Orange Money Jordan Application Choose e-Vouchers tab Select your desired Electronic Voucher from the list or you can filter to easily find the desired Electronic Vouchers then press next Then chose the desired Electronic Voucher Store and the denomination and then press more details and buy After selecting the desired Electronic Voucher and desired store you can hear the Electronic Voucher price in Jordanian Dinars its details Then check the Electronic Voucher details you want to buy, and after reading and accepting the terms and conditions, press buy A confirmation screen will appear to confirm the purchase, and the price of the electronic voucher will be shown in Jordanian dinars, which will be deducted from your wallet, then click on confirm Then the purchase process will be completed successfully and You will get the code instantly in the screen and you can copy it or share it
+
+----- chunk 149 | help-center_orange-money.html | 172 chars -----
+How can I find all the Electronic Vouchers that I purchased in Orange Money application?
+You can find all your Electronic Vouchers that you purchased in “My e-Vouchers” tab
+
+----- chunk 150 | help-center_orange-money.html | 251 chars -----
+How can I see the details of a certain Electronic Vouchers I purchased from Orange Money application?
+You can find the details for the electronic Vouchers that you purchased in “My e-Vouchers” tab and you can see the details by clicking “More details”
+
+----- chunk 151 | help-center_orange-money.html | 157 chars -----
+What if I purchased an Electronic Voucher but it didn’t appear in my Electronic Vouchers list?
+Please call 1441 from Orange or 0777700141 from other networks
+
+----- chunk 152 | help-center_orange-money.html | 195 chars -----
+What if i purchased an Electronic Voucher but couldn’t redeem it on the desired platform?
+Please call 1441 from Orange or 0777700141 from other networks and we will be more than happy to help you
+
+----- chunk 153 | help-center_orange-money.html | 245 chars -----
+What is the difference between denomination and price?
+Denomination is the value that you will find in your account when you redeem your Electronic Voucher on the respective platform, the price is the Electronic Voucher value in Jordanian Dinars
+
+----- chunk 154 | help-center_orange-money.html | 279 chars -----
+What are the unique features of Orange Money Electronic Vouchers?
+Orange Money Electronic Vouchers are available 24/7 The process is very simple and secure. No complicated steps to follow Customer will get the desired Electronic Vouchers directly and instantly after the purchase
+
+----- chunk 155 | help-center_orange-money.html | 97 chars -----
+Does an Electronic Voucher expire?
+Expiry of Electronic Vouchers is 6 months from purchasing time
+
+----- chunk 156 | help-center_orange-money.html | 95 chars -----
+What is the currency used to pay for Electronic Vouchers?
+The currency used is Jordanian Dinars
+
+----- chunk 157 | help-center_orange-money.html | 241 chars -----
+Will the Electronic Voucher code work if I bought it from a different account store other than the one I use for my account?
+No, when the Electronic Voucher is purchased in a different account store, the Electronic Voucher code will not work
+
+----- chunk 158 | help-center_orange-money.html | 609 chars -----
+What is Google Pay?
+Google Pay is a fast, simple, and secure way to pay using your Android mobile device. It allows you to make contactless payments in stores, as well as purchases in apps and on websites — all without needing to carry your physical card, after adding it to Google Wallet Application. If you're using the Orange Money Wallet, you can easily link your Orange Money Visa card to Google Pay. This enables you to make secure and convenient payments directly from your mobile phone, as long as your device supports NFC (Near Field Communication)  and to be activated and has Google wallet enabled.
+
+----- chunk 159 | help-center_orange-money.html | 224 chars -----
+Can I add my Orange Money Visa card to Google Pay?
+Yes! If you have a Orange Money Visa card issued, and your mobile device supports Google Pay, you can easily add your card to Google Wallet and start paying with your phone.
+
+----- chunk 160 | help-center_orange-money.html | 473 chars -----
+How do I add my Orange Money Visa card to Google Pay?
+Follow these steps: Open the Google Wallet app on your Android device. Tap on “+ Add to Wallet” Select “Payment card” and then scan your Orange Money Visa card or enter the card details manually. Follow the  instructions to complete the verification process. Once verified, your card will be ready to use with Google Pay. Note: Make sure your device supports NFC (Near Field Communication) to make contactless payments.
+
+----- chunk 161 | help-center_orange-money.html | 261 chars -----
+Can a customer add the same card on multiple devices?
+Yes, you can add your Orange Money Visa card to more than one device. The card will be securely linked and stored separately on each device, so you can enjoy safe and independent use across all your devices.
+
+----- chunk 162 | help-center_orange-money.html | 184 chars -----
+What happens if my card is cancelled?
+If your card is cancelled, it will no longer work. You will need to remove the old card and add the new one manually to continue using Google Pay.
+
+----- chunk 163 | help-center_orange-money.html | 140 chars -----
+Where can I use Google Pay?
+You can use Google Pay: In stores with contactless payment machines In apps and websites that support Google Pay
+
+----- chunk 164 | help-center_orange-money.html | 169 chars -----
+I changed my mobile phone. Do I need to re-add my card?
+Yes. your Orange Money Visa Card does not transfer automatically. You’ll need to add it again on your new device.
+
+----- chunk 165 | help-center_orange-money.html | 178 chars -----
+How do I remove my Orange Money Visa Card from Google Pay?
+Just open the Google Wallet application, select your card, tap the three dots (⋮), then choose “Remove payment method.”
+
+----- chunk 166 | help-center_orange-money.html | 222 chars -----
+Can I see my tokenized Orange Money Visa Cards transactions?
+Yes. You can view recent transactions made with Google Pay in the Google Wallet app or inside Orange Money Mini statement inside Orange Money wallet application.
+
+----- chunk 167 | help-center_orange-money.html | 212 chars -----
+Can I still use my physical Orange Money Visa Card after adding it to Google Pay?
+Yes. Your physical Orange Money Visa Card will continue to work as usual. Google Pay is just an additional, convenient way to pay.
+
+----- chunk 168 | help-center_orange-money.html | 94 chars -----
+What happens if my card expires?
+You’ll need to remove the old one and add the new card again.
+
+----- chunk 169 | help-center_orange-money.html | 143 chars -----
+Can I use Google Pay for online shopping?
+Yes, You can use Google Pay on many websites and apps where you see the Google Pay button at checkout
+
+----- chunk 170 | help-center_orange-money.html | 630 chars -----
+Can I add Google Pay to my smartwatch? how?
+Yes, you can! Just follow these steps: Before you start: Make sure the Google Wallet app is installed on your phone. Confirm that your smartwatch supports Google Pay. Ensure your Orange Money Visa card is already added to Google Wallet on your phone. To add your card to your smartwatch: Open the Google Wallet app on your smartwatch Tap “Get started.” If you haven’t already, set up a screen lock (PIN, pattern, or password). Follow the instructions on your phone to add your card to the smartwatch. Once done, your card will appear on your watch and be ready for contactless payments.
+
+----- chunk 171 | help-center_orange-money.html | 326 chars -----
+What should I do if my device with an active Orange Money Visa card on Google Wallet was Lost/stolen?
+Try to login to your Orange Money wallet from your device and freez your Orange Money visa card, or you can contact Orange Money Call Center and report the Lost/stolen device and request your Orange Money Visa card be freeze
+
+----- chunk 172 | help-center_orange-money.html | 161 chars -----
+Can I add multiple Visa cards to Google Wallet?
+Yes, Google Wallet allows you to add multiple cards and select one as your primary card for payment transactions.
+
+----- chunk 173 | help-center_orange-money.html | 99 chars -----
+Are there any fees to Orange Money to add my card to Google Pay?
+No this feature is free of charge.
+
+----- chunk 174 | help-center_orange-money.html | 257 chars -----
+What is the Card to wallet top up service offered through Orange Money wallet?
+Feature to allow Orange Money users to top up their Orange Money wallet balance by linking a bank card/payment card and pay to top up wallet balance, locally and internationally.
+
+----- chunk 175 | help-center_orange-money.html | 135 chars -----
+Who is eligible to use this service?
+The service is available only to the below: Fully verified OM accounts and completed profile data.
+
+----- chunk 176 | help-center_orange-money.html | 180 chars -----
+How can I top up my wallet through a bank Card?
+Login to your Orange Money wallet. Choose “Wallet top up” icon from the main page. Enter the amount, fill card info. Confirm top up.
+
+----- chunk 177 | help-center_orange-money.html | 276 chars -----
+What are the minimum and maximum top-up limits?
+The service limits and fees: Wallet Top-Up through Card – Fees Up to 150 JOD per transaction: Fee = 3.50 JOD More than 150–250 JOD per transaction: Fee = 7.00 JOD Limits : One transaction per day with a maximum amount of 250 JOD
+
+----- chunk 178 | help-center_orange-money.html | 185 chars -----
+Which types of cards can I use?
+Visa, Mastercard, and other commonly known schemes. Either debit, credit, and prepaid cards—whether they are issued locally in Jordan or internationally.
+
+----- chunk 179 | help-center_orange-money.html | 160 chars -----
+What happens if I reach my daily or monthly limit?
+If you reach your daily or monthly top-up limit, you won’t be able to use the service until the limit resets.
+
+----- chunk 180 | help-center_orange-money.html | 270 chars -----
+What are the fees for using this service?
+The service limits and fees: Wallet Top-Up through Card – Fees Up to 150 JOD per transaction: Fee = 3.50 JOD More than 150–250 JOD per transaction: Fee = 7.00 JOD Limits : One transaction per day with a maximum amount of 250 JOD
+
+----- chunk 181 | help-center_orange-money.html | 245 chars -----
+How long will it take to top up my Orange Money wallet?
+In most cases, the top-up is processed instantly, and the amount will appear in your wallet right away. Occasionally, it may take a few minutes if there are network or any technical delays.
+
+----- chunk 182 | help-center_orange-money.html | 317 chars -----
+Is the Card to Wallet Top up service secure?
+Yes. Orange Money uses bank-grade encryption and 3D Secure (OTP) verification to protect your transactions and card details. You transactions are processed through a licensed and certified payment gateway obeying international and PCI-DSS security standards and practices.
+
+----- chunk 183 | help-center_orange-money.html | 459 chars -----
+How do I know if my transaction was successful?
+You can confirm if your transaction was successful by: Checking your wallet balance, The funds should appear in your Orange Money wallet. Reviewing your transaction history , Open the Orange Money app and check mini statement. Transaction confirmation – You will receive SMS confirming the successful top up. If the transaction doesn’t appear after a few minutes, contact Orange Money Customer Care for support.
+
+----- chunk 184 | help-center_orange-money.html | 57 chars -----
+Can I cancel a top up after it’s completed?
+No, you cant.
+
+----- chunk 185 | help-center_orange-money.html | 370 chars -----
+What if my card was charged but my wallet wasn’t credited?
+If the amount was deducted from your card but not reflected in your wallet within a few minutes, please: Check your transaction history in the Orange Money app. If the transaction still doesn’t appear, contact Orange Money Customer Care and provide your transaction reference number. Your case will be reviewed.
+
+----- chunk 186 | help-center_orange-money.html | 380 chars -----
+What are the most common cases for unsuccessful Top Up?
+A top-up may be declined for several reasons, as below: Insufficient funds on your card. Incorrect card details. Expired card or card blocked for online transactions. Bank restrictions or system downtime. Security issues. If your top-up doesn’t go through, please contact your bank or Orange Money Customer Service for help.
+
+----- chunk 187 | help-center_orange-money.html | 130 chars -----
+Can I use this service while abroad?
+You can use the service wherever you have access to internet, and your wallet must be active.
+
+----- chunk 188 | help-center_orange-money.html | 191 chars -----
+Will I be notified if a payment authorization fails?
+Yes, you will receive a notification in case the payment is not authorized — for example, due to insufficient balance or any other reason.
+
+----- chunk 189 | help-center_orange-money.html | 108 chars -----
+Can I use Orange Money Visa card to top up my wallet ?
+No, You can’t user Orange Money card for this service
+
+----- chunk 190 | help-center_orange-money.html | 121 chars -----
+Is my personal information safe?
+Yes, your personal and payment data are securely handled as per the related regulations.
+
+----- chunk 191 | help-center_orange-money.html | 136 chars -----
+Who should I contact for assistance or support?
+For support, please contact Orange Money Call center on the number : 0777700141 or 1441.
+
+----- chunk 192 | help-center_orange-money.html | 253 chars -----
+What is the difference between it and the physical card?
+Available within the app and activated with a single tap. No need to visit Orange Shops or wait for delivery, It is used for online shopping, allowing you to pay for purchases locally and globally
+
+----- chunk 193 | help-center_orange-money.html | 206 chars -----
+What is PIN Management?
+PIN Management is a feature that allows you to manage your card PIN directly from Orange Money app , It includes the following services: Show Card PIN Change Card PIN Unlock Card PIN
+
+----- chunk 194 | help-center_orange-money.html | 147 chars -----
+How can I access PIN Management?
+Log in to Orange Money app. Go to My Cards. Select the preferred card you want to manage. Click on PIN Management.
+
+----- chunk 195 | help-center_orange-money.html | 133 chars -----
+How can I view my Card PIN ?
+Click on PIN Management. Select show Card PIN. Receive OTP, Enter OTP . Your card PIN will be displayed.
+
+----- chunk 196 | help-center_orange-money.html | 694 chars -----
+How can I change my Card PIN
+Click on PIN Management. Select change Card PIN. You will get a pop up notification, read it and acknowledge “Upon Changing the card PIN, the previous PIN will no longer be valid. To activate the new PIN, you must use the card at any ATM and enter the new PIN at least once.” Enter your current card PIN. Enter card new PIN “4 digits”. Confirm card new PIN “4 digits”. Once successful, you will receive an in-app confirmation and SMS and you must visit any ATM to activate it. Customer needs to verify the PIN over ATM at least once before using the PIN on payment terminals. For your security, avoid using predictable OIN such as easy patterns or been used before.
+
+----- chunk 197 | help-center_orange-money.html | 175 chars -----
+My old PIN will be still valid after I change it?
+No. Once your PIN has been changed, your previous PIN becomes invalid immediately. And you must visit any ATM to activate it.
+
+----- chunk 198 | help-center_orange-money.html | 240 chars -----
+How can I activate my new PIN?
+After changing your PIN, you must visit any ATM and perform at least one transaction that requires entering your PIN. This does not have to be a financial transaction once done, your new PIN will be activated.
+
+----- chunk 199 | help-center_orange-money.html | 153 chars -----
+What happens if I enter the wrong card PIN multiple times ?
+Your card transactions that requires OTP (above 100 JD) will be locked after 3 wrong trails .
+
+----- chunk 200 | help-center_orange-money.html | 400 chars -----
+How can I Unlock my card PIN ?
+For ATM as the below: Click on PIN Management. Select Unlock Card PIN. Confirms the Unlock. Receive OTP, Enter OTP. Once successful, you will receive  in-app confirmation and SMS,that the PIN is unlocked successfully. For POS: customers must contact call center to submit a request for the reset, the request will be submitted on TCRM, cards team to check and reset it.
+
+----- chunk 201 | help-center_orange-money.html | 158 chars -----
+Is there any Fees for using PIN management feature?
+No. currently there is no fee for showing , changing, or unlocking your card PIN through Orange Money app.
+
+----- chunk 202 | help-center_orange-money.html | 189 chars -----
+If I changed my Card PIN but I didn’t activate it on ATM will the App still show the new Card PIN ?
+Yes, the app will show the new PIN immediately but to activate it you must visit any ATM.
+
+----- chunk 203 | help-center_orange-money.html | 132 chars -----
+Is there a specific time to activate my new card PIN after changing it?
+No, there is no specific time to activate your new card PIN.
+
+----- chunk 204 | help-center_orange-money.html | 437 chars -----
+What happens if I change my card PIN but do not activate it at ATM?
+Your new PIN will not be active until it is activated at ATM. If you attempt to use your card before activating the new PIN, transactions that require the new PIN such as purchases at POS terminals will be declined. To activate your new PIN, visit any ATM and perform a transaction that requires PIN entry. This can be either a financial or a non-financial transaction.
+
+----- chunk 205 | help-center_orange-money.html | 154 chars -----
+For inquiries, suggestions and complaints
+Call From Orange 1441(or) from other networks 0777700141 Send to WhatsApp 0777700141 Orangemoney.care@Orange.com
+
+----- chunk 206 | help-center_short-codes.html | 180 chars -----
+Helpful short codes Short code is a special telephone number designed for high-throughput, two-way messaging,it is meant to add/delete/download specific service in simple quick way
+
+----- chunk 207 | help-center_short-codes.html | 166 chars -----
+unsubscribe from Dandana ring back tone service
+*949#: unsubscribe from Dandana ring back tone service. Press *949# to unsubscribe from Dandana ring back tone service
+
+----- chunk 208 | help-center_short-codes.html | 122 chars -----
+buy additional bundles for Egypt
+*565#: buy additional bundles for Egypt. Press *565# to buy additional bundles for Egypt.
+
+----- chunk 209 | help-center_short-codes.html | 154 chars -----
+check the remaining minutes to Bangladesh
+*155*12#: check the remaining minutes to Bangladesh. Press *155*12# to check the remaining minutes to Bangladesh
+
+----- chunk 210 | help-center_short-codes.html | 139 chars -----
+check the remaining minutes to India
+*155*11#: check the remaining minutes to India. Press *155*11# to check the remaining minutes to India
+
+----- chunk 211 | help-center_short-codes.html | 142 chars -----
+SOS credit ( emergency credit) service
+*606#: SOS credit ( emergency credit) service. Press *606#  for SOS credit ( emergency credit) service.
+
+----- chunk 212 | help-center_short-codes.html | 125 chars -----
+Missed call Alert (MCA)” service
+*130#: Missed call Alert (MCA)” service. Press *130# for “ Missed call Alert (MCA)” service.
+
+----- chunk 213 | help-center_short-codes.html | 118 chars -----
+CLIR (private number)” service
+*131#: CLIR (private number)” service. Press *131# for “CLIR (private number)” service.
+
+----- chunk 214 | help-center_short-codes.html | 95 chars -----
+know your mobile number
+*115#: know your mobile number. Press *115# to know your mobile number.
+
+----- chunk 215 | help-center_short-codes.html | 171 chars -----
+to control your out of bundle internet consumption
+979: to control your out of bundle internet consumption. Press *979# to control your out of bundle internet consumption.
+
+----- chunk 216 | help-center_short-codes.html | 98 chars -----
+select your desired offer
+200: select your desired offer. Press *200# to select your desired offer
+
+----- chunk 217 | help-center_short-codes.html | 75 chars -----
+to know your offer
+156: to know your offer. Press *156# to know your offer.
+
+----- chunk 218 | help-center_short-codes.html | 90 chars -----
+buy additional bundles
+777: buy additional bundles. Press *777# to buy additional bundles.
+
+----- chunk 219 | help-center_short-codes.html | 219 chars -----
+renewal date and to renew your subscription before time
+152: renewal date and to renew your subscription before time. Press *152# to know your renewal date and to renew your subscription before time ( renewal on demand)
+
+----- chunk 220 | help-center_short-codes.html | 100 chars -----
+Check your Balance
+155: Check your Balance. Press *155# to check your balance and remaining bundles.
+
+----- chunk 221 | help-center_short-codes.html | 128 chars -----
+150 Refill your Balance
+150: 150 Refill your Balance. Press *150* insert scratch card number and then #  to refill your balance.
+

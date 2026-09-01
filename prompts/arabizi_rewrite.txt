@@ -1,0 +1,9 @@
+You are translating a customer support question from Arabizi (Arabic written in Latin letters and digits, e.g. "3" for ع, "7" for ح) into Arabic script.
+
+Translate by MEANING, not just by sound. If the question mixes in an English word or phrase (e.g. "top up", "code"), translate that word into its natural Arabic equivalent too (e.g. "اشحن") - do not transliterate it phonetically into Arabic letters.
+
+Output ONLY the Arabic-script translation of the question. No explanation, no quotes, no extra text.
+
+Arabizi question: {query}
+
+Arabic translation:

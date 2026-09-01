@@ -1,0 +1,34 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: agent-assist-qdrant
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    volumes:
+      - qdrant_data:/qdrant/storage
+
+  api:
+    build: .
+    container_name: agent-assist-api
+    ports:
+      - "8000:8000"
+    environment:
+      # Overrides embed_store.py's localhost default - "qdrant" is this
+      # compose file's service name, which Docker resolves on the shared
+      # network. Inside this container, "localhost" would mean itself.
+      QDRANT_URL: http://qdrant:6333
+      TZ: Asia/Amman
+    env_file:
+      - .env
+    depends_on:
+      - qdrant
+    volumes:
+      # Model weights (multilingual-e5-base, the reranker) download from
+      # HuggingFace Hub on first run - this volume persists them across
+      # container restarts/rebuilds instead of re-downloading ~1GB+ each time.
+      - hf_cache:/root/.cache/huggingface
+
+volumes:
+  qdrant_data:
+  hf_cache:

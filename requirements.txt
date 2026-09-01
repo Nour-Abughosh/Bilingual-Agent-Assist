@@ -1,0 +1,14 @@
+beautifulsoup4
+python-docx
+pymupdf
+pytest
+qdrant-client
+sentence-transformers
+openai
+python-dotenv
+fastapi
+uvicorn
+rank_bm25
+tiktoken
+streamlit
+requests

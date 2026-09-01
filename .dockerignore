@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+corpus/
+extraction-samples/
+scratch_chunks/
+models/
+tests/
+scripts/
+.env
+*.md

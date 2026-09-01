@@ -1,0 +1,32 @@
+## What types of credit cards are accepted ?
+Visa and MasterCard debit and credit. (Cards must be activated for online transactions).
+
+## What browsers version do I need to have ?
+Microsoft Edge, Firefox, Safari or Google Chrome
+
+## Is it really safe to use my credit card/payment information ?
+Yes our online payment gateway uses 3D Secure.
+
+## Do I need to be signed-in to use the online payment ?
+No, you don’t need to.
+
+## What happens In case of illegal activity such as Fraud and/or Financial Crimes?
+Customer has the right to object on fraudulent activities and if proven customer will be refunded.
+
+## How long does it take for my bill to be processed?
+Your payment will be processed instantly.
+
+## What services can I pay bills for?
+Mobile, Fixed, Internet Everywhere, ADSL/Fiber and Bait Al Aileh convergent offers.
+
+## How can I confirm that a payment has been made?
+After the payment is confirmed and processed, a confirmation SMS will be sent by Orange and by the customer’s bank.
+
+## What do I have to do to access the bill details online?
+You can access your bill details through Orange e-care (log in account).
+
+## What if I’m not able to complete a transaction electronically?
+You can contact our Call Center by calling 1777 or 077700177 or contact us through Orange Live Chat or you can visit our Shops , if the transaction is declined by the issuer, then you need to contact your Bank.
+
+## What is the minimum amount i can pay?
+The minimum amount is 5.0 JOD.
