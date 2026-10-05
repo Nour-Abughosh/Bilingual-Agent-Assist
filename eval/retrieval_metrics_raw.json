@@ -1,0 +1,4708 @@
+{
+  "per_item": [
+    {
+      "item_id": "en_simple_factual_001",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What types of credit cards are accepted ?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_bills-payment:000"
+      ],
+      "ranked_ids": [
+        "en:help-center_bills-payment:000",
+        "en:help-center_orange-money:087",
+        "en:help-center_orange-money:081",
+        "en:help-center_bills-payment:002",
+        "en:help-center_international-roaming:020",
+        "en:help-center_orange-money:091",
+        "en:help-center_orange-money:055",
+        "en:help-center_mobile-lines:012",
+        "en:help-center_international-roaming:018",
+        "en:help-center_international-roaming:014"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_002",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What services can I pay bills for?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_bills-payment:006"
+      ],
+      "ranked_ids": [
+        "en:help-center_bills-payment:006",
+        "en:help-center_orange-money:005",
+        "en:help-center_orange-money:039",
+        "en:help-center_orange-money:056",
+        "en:help-center_fiber-adsl:026",
+        "en:help-center_orange-money:072",
+        "en:help-center_bills-payment:008",
+        "en:help-center_international-roaming:000",
+        "en:help-center_bills-payment:005",
+        "en:help-center_orange-money:089"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_003",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What is Orange Fiber?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_fiber-adsl:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_fiber-adsl:001",
+        "en:help-center_fiber-adsl:008",
+        "en:help-center_fiber-adsl:000",
+        "en:help-center_fiber-adsl:006",
+        "en:help-center_fiber-adsl:022",
+        "en:help-center_fiber-adsl:007",
+        "en:help-center_fiber-adsl:009",
+        "en:help-center_fiber-adsl:003",
+        "en:help-center_mobile-lines:000",
+        "en:help-center_fiber-adsl:005"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_004",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What is Orange Fiber Features?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_fiber-adsl:008"
+      ],
+      "ranked_ids": [
+        "en:help-center_fiber-adsl:008",
+        "en:help-center_fiber-adsl:001",
+        "en:help-center_fiber-adsl:021",
+        "en:help-center_fiber-adsl:000",
+        "en:help-center_fiber-adsl:006",
+        "en:help-center_fiber-adsl:022",
+        "en:help-center_fiber-adsl:007",
+        "en:help-center_orange-money:063",
+        "en:help-center_fiber-adsl:030",
+        "en:help-center_fiber-adsl:009"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_005",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What is Roaming Data Bill Control Feature (Anti-Bill shock)?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_international-roaming:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_international-roaming:001",
+        "en:help-center_international-roaming:002",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:005",
+        "en:help-center_international-roaming:011",
+        "en:help-center_international-roaming:010",
+        "en:help-center_mobile-lines:009",
+        "en:help-center_mobile-lines:002",
+        "en:help-center_international-roaming:007",
+        "en:help-center_international-roaming:008"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_006",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "How can I subscribe to roaming the service?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_international-roaming:002"
+      ],
+      "ranked_ids": [
+        "en:help-center_international-roaming:002",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:011",
+        "en:help-center_international-roaming:001",
+        "en:help-center_international-roaming:008",
+        "en:help-center_international-roaming:005",
+        "en:help-center_international-roaming:006",
+        "en:help-center_international-roaming:010",
+        "en:help-center_international-roaming:009",
+        "en:help-center_international-roaming:007"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_007",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What is Data carry over feature?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_mobile-lines:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_mobile-lines:001",
+        "en:help-center_mobile-lines:020",
+        "en:help-center_mobile-lines:002",
+        "en:help-center_international-roaming:001",
+        "en:help-center_mobile-lines:009",
+        "en:help-center_orange-money:084",
+        "en:help-center_international-roaming:019",
+        "en:help-center_mobile-lines:019",
+        "en:help-center_orange-money:083",
+        "en:help-center_orange-money:102"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_008",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "How can I replace my SIM card?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_mobile-lines:007"
+      ],
+      "ranked_ids": [
+        "en:help-center_international-roaming:017",
+        "en:help-center_mobile-lines:007",
+        "en:help-center_orange-money:024",
+        "en:help-center_orange-money:105",
+        "en:help-center_orange-money:025",
+        "en:help-center_orange-money:074",
+        "en:help-center_orange-money:077",
+        "en:help-center_orange-money:073",
+        "en:help-center_orange-money:109",
+        "en:help-center_orange-money:069"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_009",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "How can I open an Orange Money wallet?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:001",
+        "en:help-center_orange-money:002",
+        "en:help-center_orange-money:004",
+        "en:help-center_orange-money:009",
+        "en:help-center_orange-money:011",
+        "en:help-center_orange-money:051",
+        "en:help-center_orange-money:085",
+        "en:help-center_orange-money:069",
+        "en:help-center_orange-money:092",
+        "en:help-center_orange-money:044"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_010",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "What can I do with my wallet?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:005"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:005",
+        "en:help-center_orange-money:080",
+        "en:help-center_orange-money:029",
+        "en:help-center_orange-money:054",
+        "en:help-center_orange-money:096",
+        "en:help-center_orange-money:011",
+        "en:help-center_orange-money:024",
+        "en:help-center_orange-money:023",
+        "en:help-center_fiber-adsl:012",
+        "en:help-center_orange-money:009"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_011",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "How can I get the Missed call Alert (MCA)” service?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:006"
+      ],
+      "ranked_ids": [
+        "en:help-center_short-codes:006",
+        "en:help-center_mobile-lines:005",
+        "en:help-center_mobile-lines:022",
+        "en:help-center_international-roaming:016",
+        "en:help-center_mobile-lines:013",
+        "en:help-center_international-roaming:020",
+        "en:help-center_orange-money:037",
+        "en:help-center_orange-money:024",
+        "en:help-center_international-roaming:011",
+        "en:help-center_fiber-adsl:019"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_simple_factual_012",
+      "language": "en",
+      "type": "simple_factual",
+      "question": "How can I control my out of bundle internet consumption?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:009"
+      ],
+      "ranked_ids": [
+        "en:help-center_short-codes:009",
+        "en:help-center_mobile-lines:019",
+        "en:help-center_international-roaming:001",
+        "en:help-center_mobile-lines:013",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:011",
+        "en:help-center_fiber-adsl:023",
+        "en:help-center_international-roaming:020",
+        "en:help-center_international-roaming:008",
+        "en:help-center_international-roaming:010"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_001",
+      "language": "en",
+      "type": "exact_value",
+      "question": "What are the exact contact details for Orange Money inquiries, suggestions, and complaints?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:114"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:114",
+        "en:help-center_orange-money:100",
+        "en:help-center_bills-payment:009",
+        "en:help-center_orange-money:063",
+        "en:help-center_orange-money:044",
+        "en:help-center_mobile-lines:015",
+        "en:help-center_orange-money:095",
+        "en:help-center_orange-money:059",
+        "en:help-center_mobile-lines:003",
+        "en:help-center_international-roaming:000"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_002",
+      "language": "en",
+      "type": "exact_value",
+      "question": "How to unsubscribe from Dandana ring back tone service?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_short-codes:001",
+        "en:help-center_mobile-lines:013",
+        "en:help-center_international-roaming:012",
+        "en:help-center_fiber-adsl:024",
+        "en:help-center_international-roaming:020",
+        "en:help-center_international-roaming:011",
+        "en:help-center_orange-money:030",
+        "en:help-center_mobile-lines:003",
+        "en:help-center_international-roaming:005",
+        "en:help-center_fiber-adsl:016"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_003",
+      "language": "en",
+      "type": "exact_value",
+      "question": "How to check the remaining minutes to India?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:004"
+      ],
+      "ranked_ids": [
+        "en:help-center_short-codes:004",
+        "en:help-center_short-codes:003",
+        "en:help-center_international-roaming:020",
+        "en:help-center_mobile-lines:013",
+        "en:help-center_mobile-lines:018",
+        "en:help-center_international-roaming:005",
+        "en:help-center_international-roaming:012",
+        "en:help-center_short-codes:014",
+        "en:help-center_orange-money:047",
+        "en:help-center_international-roaming:008"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_004",
+      "language": "en",
+      "type": "exact_value",
+      "question": "What if i purchased an Electronic Voucher but couldn’t redeem it on the desired platform?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:061"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:061",
+        "en:help-center_orange-money:060",
+        "en:help-center_orange-money:066",
+        "en:help-center_orange-money:057",
+        "en:help-center_orange-money:062",
+        "en:help-center_orange-money:058",
+        "en:help-center_orange-money:064",
+        "en:help-center_orange-money:059",
+        "en:help-center_orange-money:063",
+        "en:help-center_orange-money:094"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_005",
+      "language": "en",
+      "type": "exact_value",
+      "question": "Are there any monthly or yearly fees paid to keep my wallet open?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:022"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:022",
+        "en:help-center_orange-money:110",
+        "en:help-center_orange-money:007",
+        "en:help-center_orange-money:082",
+        "en:help-center_orange-money:001",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:012",
+        "en:help-center_orange-money:086",
+        "en:help-center_orange-money:002",
+        "en:help-center_orange-money:011"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_006",
+      "language": "en",
+      "type": "exact_value",
+      "question": "What are the fees for top up service?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:089"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:086",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:083",
+        "en:help-center_orange-money:095",
+        "en:help-center_orange-money:090",
+        "en:help-center_orange-money:088",
+        "en:help-center_fiber-adsl:034",
+        "en:help-center_orange-money:093",
+        "en:help-center_orange-money:085",
+        "en:help-center_orange-money:091"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_007",
+      "language": "en",
+      "type": "exact_value",
+      "question": "What is the maximum limit for CliQ transfers per day?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:040"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:040",
+        "en:help-center_orange-money:041",
+        "en:help-center_orange-money:086",
+        "en:help-center_orange-money:046",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:038",
+        "en:help-center_orange-money:019",
+        "en:help-center_orange-money:088",
+        "en:help-center_orange-money:043",
+        "en:help-center_international-roaming:001"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_exact_value_008",
+      "language": "en",
+      "type": "exact_value",
+      "question": "Can I receive Calls While Roaming?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_mobile-lines:021"
+      ],
+      "ranked_ids": [
+        "en:help-center_mobile-lines:021",
+        "en:help-center_international-roaming:002",
+        "en:help-center_international-roaming:000",
+        "en:help-center_international-roaming:001",
+        "en:help-center_mobile-lines:005",
+        "en:help-center_international-roaming:016",
+        "en:help-center_international-roaming:012",
+        "en:help-center_fiber-adsl:014",
+        "en:help-center_international-roaming:008",
+        "en:help-center_international-roaming:010"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_001",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "What are all the different ways I can check my Orange balance?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:014",
+        "en:help-center_mobile-lines:015",
+        "en:help-center_orange-money:014"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:014",
+        "en:help-center_mobile-lines:015",
+        "en:help-center_short-codes:014",
+        "en:help-center_international-roaming:011",
+        "en:help-center_international-roaming:008",
+        "en:help-center_orange-money:092",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:009",
+        "en:help-center_international-roaming:007",
+        "en:help-center_orange-money:066"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.3333333333333333,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_002",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "Is fiber better than ADSL, and what happens to my old plan if I switch?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_fiber-adsl:006",
+        "en:help-center_fiber-adsl:032"
+      ],
+      "ranked_ids": [
+        "en:help-center_fiber-adsl:007",
+        "en:help-center_fiber-adsl:006",
+        "en:help-center_fiber-adsl:025",
+        "en:help-center_orange-money:077",
+        "en:help-center_bills-payment:006",
+        "en:help-center_fiber-adsl:000",
+        "en:help-center_fiber-adsl:032",
+        "en:help-center_fiber-adsl:009",
+        "en:help-center_fiber-adsl:003",
+        "en:help-center_fiber-adsl:005"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 0.5,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_003",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "What phone do I need for Digital Voice, and is my area even covered?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_fiber-adsl:011",
+        "en:help-center_fiber-adsl:010"
+      ],
+      "ranked_ids": [
+        "en:help-center_fiber-adsl:010",
+        "en:help-center_fiber-adsl:011",
+        "en:help-center_fiber-adsl:012",
+        "en:help-center_fiber-adsl:015",
+        "en:help-center_fiber-adsl:009",
+        "en:help-center_fiber-adsl:014",
+        "en:help-center_fiber-adsl:019",
+        "en:help-center_fiber-adsl:020",
+        "en:help-center_fiber-adsl:017",
+        "en:help-center_fiber-adsl:018"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_004",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "What exactly is Google Pay, and can I still use my physical card after adding it?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:067",
+        "en:help-center_orange-money:076"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:076",
+        "en:help-center_orange-money:067",
+        "en:help-center_orange-money:071",
+        "en:help-center_orange-money:072",
+        "en:help-center_orange-money:068",
+        "en:help-center_orange-money:078",
+        "en:help-center_orange-money:069",
+        "en:help-center_orange-money:101",
+        "en:help-center_orange-money:079",
+        "en:help-center_orange-money:082"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_005",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "What is CliQ and how many transfers can I do per day with it?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:038",
+        "en:help-center_orange-money:040"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:040",
+        "en:help-center_orange-money:038",
+        "en:help-center_orange-money:041",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:086",
+        "en:help-center_orange-money:043",
+        "en:help-center_orange-money:005",
+        "en:help-center_orange-money:046",
+        "en:help-center_orange-money:039",
+        "en:help-center_orange-money:019"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_006",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "How does international roaming work in general, and how do I control my data bill while roaming?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_international-roaming:002",
+        "en:help-center_international-roaming:001"
+      ],
+      "ranked_ids": [
+        "en:help-center_international-roaming:002",
+        "en:help-center_international-roaming:001",
+        "en:help-center_international-roaming:000",
+        "en:help-center_mobile-lines:021",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:005",
+        "en:help-center_international-roaming:011",
+        "en:help-center_international-roaming:008",
+        "en:help-center_orange-money:096",
+        "en:help-center_mobile-lines:013"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_007",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "How do I top up my wallet with a bank card, and what does it cost me?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:085",
+        "en:help-center_orange-money:089"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:085",
+        "en:help-center_orange-money:083",
+        "en:help-center_orange-money:086",
+        "en:help-center_orange-money:090",
+        "en:help-center_orange-money:095",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:098",
+        "en:help-center_orange-money:091",
+        "en:help-center_orange-money:005",
+        "en:help-center_orange-money:092"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "en_multi_chunk_008",
+      "language": "en",
+      "type": "multi_chunk",
+      "question": "What are my options if I run out of my internet bundle before the month ends?",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_mobile-lines:001",
+        "en:help-center_mobile-lines:002"
+      ],
+      "ranked_ids": [
+        "en:help-center_short-codes:009",
+        "en:help-center_mobile-lines:001",
+        "en:help-center_international-roaming:011",
+        "en:help-center_international-roaming:008",
+        "en:help-center_international-roaming:012",
+        "en:help-center_international-roaming:010",
+        "en:help-center_international-roaming:006",
+        "en:help-center_international-roaming:003",
+        "en:help-center_international-roaming:007",
+        "en:help-center_international-roaming:005"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 0.5,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 0.5,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_should_refuse_001",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "What is the capital of France?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_002",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "How do I bake a chocolate cake?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_003",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "Who won the last World Cup?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_004",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "Can I use my Orange SIM card in a satellite phone?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_005",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "Does Orange Jordan offer 5G home internet plans?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_006",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "Does Orange Jordan support eSIM for iPhone?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_007",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "Can I get a refund if I'm just unhappy with the customer service, not because of fraud?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_should_refuse_008",
+      "language": "en",
+      "type": "should_refuse",
+      "question": "What's the dialing code to call Antarctica?",
+      "should_refuse": true
+    },
+    {
+      "item_id": "en_informal_001",
+      "language": "en",
+      "type": "informal_english",
+      "question": "yo how do i check how much data ive got left",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:014"
+      ],
+      "ranked_ids": [
+        "en:help-center_international-roaming:001",
+        "en:help-center_mobile-lines:020",
+        "en:help-center_orange-money:014",
+        "en:help-center_short-codes:014",
+        "en:help-center_mobile-lines:001",
+        "en:help-center_international-roaming:005",
+        "en:help-center_international-roaming:012",
+        "en:help-center_fiber-adsl:013",
+        "en:help-center_short-codes:004",
+        "en:help-center_orange-money:052"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.25,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.25,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_informal_002",
+      "language": "en",
+      "type": "informal_english",
+      "question": "my phone got stolen, what happens to my wallet now",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:024"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:080",
+        "en:help-center_orange-money:024",
+        "en:help-center_orange-money:013",
+        "en:help-center_orange-money:029",
+        "en:help-center_orange-money:071",
+        "en:help-center_orange-money:023",
+        "en:help-center_orange-money:077",
+        "en:help-center_orange-money:067",
+        "en:help-center_bills-payment:004",
+        "en:help-center_orange-money:005"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_informal_003",
+      "language": "en",
+      "type": "informal_english",
+      "question": "so if i put my card on google pay can i still use the actual plastic card",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_orange-money:076"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:076",
+        "en:help-center_orange-money:068",
+        "en:help-center_orange-money:071",
+        "en:help-center_orange-money:069",
+        "en:help-center_orange-money:079",
+        "en:help-center_orange-money:078",
+        "en:help-center_orange-money:074",
+        "en:help-center_orange-money:072",
+        "en:help-center_orange-money:082",
+        "en:help-center_orange-money:067"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "en_informal_004",
+      "language": "en",
+      "type": "informal_english",
+      "question": "whats the code to top up my line with a scratch card",
+      "should_refuse": false,
+      "expected_ids": [
+        "en:help-center_short-codes:015"
+      ],
+      "ranked_ids": [
+        "en:help-center_orange-money:085",
+        "en:help-center_orange-money:083",
+        "en:help-center_orange-money:086",
+        "en:help-center_short-codes:015",
+        "en:help-center_orange-money:089",
+        "en:help-center_orange-money:095",
+        "en:help-center_orange-money:098",
+        "en:help-center_orange-money:091",
+        "en:help-center_orange-money:034",
+        "en:help-center_international-roaming:020"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.25,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.25,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_001",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي خدمة Orange فايبر؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_fiber-adsl:001"
+      ],
+      "ranked_ids": [
+        "ar:help-center_fiber-adsl:001",
+        "ar:help-center_fiber-adsl:004",
+        "ar:help-center_fiber-adsl:006",
+        "ar:help-center_fiber-adsl:003",
+        "ar:help-center_fiber-adsl:005",
+        "ar:help-center_orange-money:101",
+        "ar:help-center_orange-money:015",
+        "ar:help-center_orange-money:082",
+        "ar:help-center_mobile-lines:008",
+        "ar:help-center_fiber-adsl:000"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_002",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي مميزات خدمة Orange فايبر؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_fiber-adsl:006"
+      ],
+      "ranked_ids": [
+        "ar:help-center_fiber-adsl:006",
+        "ar:help-center_fiber-adsl:001",
+        "ar:help-center_fiber-adsl:004",
+        "ar:help-center_fiber-adsl:018",
+        "ar:help-center_fiber-adsl:003",
+        "ar:help-center_fiber-adsl:005",
+        "ar:help-center_orange-money:005",
+        "ar:help-center_mobile-lines:008",
+        "ar:help-center_orange-money:082",
+        "ar:help-center_orange-money:101"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_003",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "كيف بقدر افتح محفظة أورنج موني؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:001"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:001",
+        "ar:help-center_orange-money:011",
+        "ar:help-center_orange-money:002",
+        "ar:help-center_orange-money:004",
+        "ar:help-center_orange-money:021",
+        "ar:help-center_orange-money:050",
+        "ar:help-center_orange-money:084",
+        "ar:help-center_orange-money:102",
+        "ar:help-center_orange-money:012",
+        "ar:help-center_orange-money:006"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_004",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "شو بقدر اعمل بمحفظتي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:005"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:005",
+        "ar:help-center_orange-money:007",
+        "ar:help-center_orange-money:006",
+        "ar:help-center_orange-money:047",
+        "ar:help-center_orange-money:025",
+        "ar:help-center_orange-money:012",
+        "ar:help-center_orange-money:020",
+        "ar:help-center_orange-money:031",
+        "ar:help-center_orange-money:013",
+        "ar:help-center_orange-money:024"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_005",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي انواع بطاقات الائتمان المقبولة؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_bills-payment:000"
+      ],
+      "ranked_ids": [
+        "ar:help-center_bills-payment:000",
+        "ar:help-center_orange-money:086",
+        "ar:help-center_bills-payment:002",
+        "ar:help-center_orange-money:080",
+        "ar:help-center_orange-money:054",
+        "ar:help-center_orange-money:090",
+        "ar:help-center_fiber-adsl:006",
+        "ar:help-center_orange-money:100",
+        "ar:help-center_orange-money:008",
+        "ar:help-center_mobile-lines:011"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_006",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي الخدمات التي يمكنني سداد فواتيرها؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_bills-payment:006"
+      ],
+      "ranked_ids": [
+        "ar:help-center_bills-payment:006",
+        "ar:help-center_orange-money:102",
+        "ar:help-center_fiber-adsl:002",
+        "ar:help-center_fiber-adsl:014",
+        "ar:help-center_orange-money:101",
+        "ar:help-center_orange-money:005",
+        "ar:help-center_fiber-adsl:004",
+        "ar:help-center_international-roaming:001",
+        "ar:help-center_orange-money:086",
+        "ar:help-center_fiber-adsl:013"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_007",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "شو معنى خدمة التجوال الدولي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_international-roaming:002"
+      ],
+      "ranked_ids": [
+        "ar:help-center_international-roaming:000",
+        "ar:help-center_international-roaming:002",
+        "ar:help-center_international-roaming:012",
+        "ar:help-center_mobile-lines:020",
+        "ar:help-center_international-roaming:005",
+        "ar:help-center_international-roaming:006",
+        "ar:help-center_international-roaming:011",
+        "ar:help-center_international-roaming:003",
+        "ar:help-center_international-roaming:008",
+        "ar:help-center_international-roaming:009"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_008",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي ميزة ترحيل حزم الانترنت؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_mobile-lines:001"
+      ],
+      "ranked_ids": [
+        "ar:help-center_mobile-lines:001",
+        "ar:help-center_mobile-lines:002",
+        "ar:help-center_mobile-lines:018",
+        "ar:help-center_international-roaming:013",
+        "ar:help-center_mobile-lines:019",
+        "ar:help-center_international-roaming:012",
+        "ar:help-center_fiber-adsl:019",
+        "ar:help-center_international-roaming:005",
+        "ar:help-center_fiber-adsl:004",
+        "ar:help-center_fiber-adsl:024"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_009",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "كيف بقدر استبدل شريحة الخط؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_mobile-lines:006"
+      ],
+      "ranked_ids": [
+        "ar:help-center_mobile-lines:006",
+        "ar:help-center_orange-money:025",
+        "ar:help-center_bills-payment:010",
+        "ar:help-center_orange-money:024",
+        "ar:help-center_orange-money:047",
+        "ar:help-center_orange-money:009",
+        "ar:help-center_orange-money:023",
+        "ar:help-center_mobile-lines:014",
+        "ar:help-center_orange-money:060",
+        "ar:help-center_orange-money:014"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_010",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "شو هي القسائم الالكترونية؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:054"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:054",
+        "ar:help-center_orange-money:063",
+        "ar:help-center_orange-money:062",
+        "ar:help-center_orange-money:064",
+        "ar:help-center_orange-money:057",
+        "ar:help-center_orange-money:058",
+        "ar:help-center_orange-money:056",
+        "ar:help-center_orange-money:061",
+        "ar:help-center_orange-money:005",
+        "ar:help-center_orange-money:065"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_011",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هو نظام كليك؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:037"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:037",
+        "ar:help-center_orange-money:038",
+        "ar:help-center_orange-money:039",
+        "ar:help-center_fiber-adsl:024",
+        "ar:help-center_orange-money:041",
+        "ar:help-center_orange-money:042",
+        "ar:help-center_orange-money:040",
+        "ar:help-center_fiber-adsl:017",
+        "ar:help-center_bills-payment:001",
+        "ar:help-center_orange-money:033"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_simple_factual_012",
+      "language": "ar",
+      "type": "simple_factual",
+      "question": "ما هي خدمة ادارة الرقم السري (PIN Management)؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:101"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:101",
+        "ar:help-center_orange-money:102",
+        "ar:help-center_orange-money:104",
+        "ar:help-center_orange-money:109",
+        "ar:help-center_orange-money:103",
+        "ar:help-center_orange-money:108",
+        "ar:help-center_orange-money:106",
+        "ar:help-center_orange-money:105",
+        "ar:help-center_orange-money:112",
+        "ar:help-center_orange-money:110"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_001",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "كم رسوم فتح محفظة أورنج موني؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:004"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:004",
+        "ar:help-center_orange-money:001",
+        "ar:help-center_orange-money:109",
+        "ar:help-center_orange-money:002",
+        "ar:help-center_orange-money:011",
+        "ar:help-center_orange-money:022",
+        "ar:help-center_orange-money:081",
+        "ar:help-center_fiber-adsl:011",
+        "ar:help-center_orange-money:051",
+        "ar:help-center_orange-money:012"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_002",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "ما هو السقف الاعلى لتحويلات كليك باليوم؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:039"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:039",
+        "ar:help-center_orange-money:037",
+        "ar:help-center_orange-money:087",
+        "ar:help-center_orange-money:040",
+        "ar:help-center_orange-money:042",
+        "ar:help-center_orange-money:038",
+        "ar:help-center_orange-money:041",
+        "ar:help-center_fiber-adsl:024",
+        "ar:help-center_bills-payment:001",
+        "ar:help-center_orange-money:033"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_003",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "كم تكلفة ارسال حوالة دولية من محفظتي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:051"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:051",
+        "ar:help-center_orange-money:050",
+        "ar:help-center_orange-money:043",
+        "ar:help-center_orange-money:005",
+        "ar:help-center_orange-money:004",
+        "ar:help-center_mobile-lines:010",
+        "ar:help-center_orange-money:030",
+        "ar:help-center_fiber-adsl:011",
+        "ar:help-center_orange-money:088",
+        "ar:help-center_bills-payment:005"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_004",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "شو الكود لايقاف خدمة دندنة للنغمات؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:001"
+      ],
+      "ranked_ids": [
+        "ar:help-center_short-codes:001",
+        "ar:help-center_mobile-lines:012",
+        "ar:help-center_orange-money:024",
+        "ar:help-center_orange-money:060",
+        "ar:help-center_orange-money:035",
+        "ar:help-center_fiber-adsl:013",
+        "ar:help-center_orange-money:025",
+        "ar:help-center_orange-money:020",
+        "ar:help-center_short-codes:009",
+        "ar:help-center_orange-money:064"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_005",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "شو الكود لمعرفة رصيدي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:014"
+      ],
+      "ranked_ids": [
+        "ar:help-center_short-codes:011",
+        "ar:help-center_short-codes:014",
+        "ar:help-center_short-codes:008",
+        "ar:help-center_mobile-lines:012",
+        "ar:help-center_short-codes:013",
+        "ar:help-center_orange-money:013",
+        "ar:help-center_orange-money:059",
+        "ar:help-center_mobile-lines:014",
+        "ar:help-center_orange-money:014",
+        "ar:help-center_short-codes:003"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_006",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "شو كود شحن الخط ببطاقة الشحن؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:015"
+      ],
+      "ranked_ids": [
+        "ar:help-center_short-codes:015",
+        "ar:help-center_orange-money:084",
+        "ar:help-center_bills-payment:010",
+        "ar:help-center_orange-money:005",
+        "ar:help-center_orange-money:085",
+        "ar:help-center_orange-money:093",
+        "ar:help-center_orange-money:059",
+        "ar:help-center_mobile-lines:012",
+        "ar:help-center_mobile-lines:006",
+        "ar:help-center_short-codes:011"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_007",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "شو الكود لمعرفة الدقائق المتبقية للهند؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:004"
+      ],
+      "ranked_ids": [
+        "ar:help-center_short-codes:004",
+        "ar:help-center_mobile-lines:012",
+        "ar:help-center_short-codes:003",
+        "ar:help-center_mobile-lines:017",
+        "ar:help-center_short-codes:011",
+        "ar:help-center_short-codes:014",
+        "ar:help-center_short-codes:008",
+        "ar:help-center_short-codes:013",
+        "ar:help-center_international-roaming:005",
+        "ar:help-center_orange-money:040"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_exact_value_008",
+      "language": "ar",
+      "type": "exact_value",
+      "question": "كم تبلغ تكلفة خدمة الاتصال الصوتي الرقمي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_fiber-adsl:011"
+      ],
+      "ranked_ids": [
+        "ar:help-center_fiber-adsl:011",
+        "ar:help-center_fiber-adsl:013",
+        "ar:help-center_fiber-adsl:012",
+        "ar:help-center_fiber-adsl:007",
+        "ar:help-center_fiber-adsl:010",
+        "ar:help-center_fiber-adsl:009",
+        "ar:help-center_fiber-adsl:015",
+        "ar:help-center_fiber-adsl:008",
+        "ar:help-center_fiber-adsl:017",
+        "ar:help-center_fiber-adsl:016"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_001",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو كل الطرق اللي بقدر فيها اعرف رصيدي مع أورنج؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:014",
+        "ar:help-center_mobile-lines:014",
+        "ar:help-center_orange-money:014"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:014",
+        "ar:help-center_short-codes:014",
+        "ar:help-center_mobile-lines:014",
+        "ar:help-center_orange-money:057",
+        "ar:help-center_orange-money:048",
+        "ar:help-center_orange-money:016",
+        "ar:help-center_orange-money:056",
+        "ar:help-center_orange-money:010",
+        "ar:help-center_orange-money:007",
+        "ar:help-center_orange-money:058"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.3333333333333333,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_002",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "هل بحتاج جهاز مودم جديد اذا حولت من ADSL لأورنج فايبر، وشو صار بالعروض القديمة؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_fiber-adsl:003",
+        "ar:help-center_fiber-adsl:027"
+      ],
+      "ranked_ids": [
+        "ar:help-center_fiber-adsl:003",
+        "ar:help-center_fiber-adsl:005",
+        "ar:help-center_orange-money:072",
+        "ar:help-center_orange-money:076",
+        "ar:help-center_fiber-adsl:004",
+        "ar:help-center_fiber-adsl:024",
+        "ar:help-center_fiber-adsl:028",
+        "ar:help-center_orange-money:013",
+        "ar:help-center_fiber-adsl:000",
+        "ar:help-center_orange-money:110"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_003",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو هي Google Pay، وبضل اقدر استخدم بطاقتي الاصلية بعد ما اضيفها؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:066",
+        "ar:help-center_orange-money:075"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:075",
+        "ar:help-center_orange-money:081",
+        "ar:help-center_orange-money:066",
+        "ar:help-center_orange-money:070",
+        "ar:help-center_orange-money:071",
+        "ar:help-center_orange-money:067",
+        "ar:help-center_orange-money:077",
+        "ar:help-center_orange-money:078",
+        "ar:help-center_orange-money:074",
+        "ar:help-center_orange-money:073"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_004",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "كيف بقدر اشحن محفظتي بالبطاقة، وشو الرسوم؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:084",
+        "ar:help-center_orange-money:088"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:088",
+        "ar:help-center_orange-money:085",
+        "ar:help-center_orange-money:050",
+        "ar:help-center_short-codes:015",
+        "ar:help-center_orange-money:051",
+        "ar:help-center_orange-money:021",
+        "ar:help-center_orange-money:030",
+        "ar:help-center_orange-money:025",
+        "ar:help-center_orange-money:093",
+        "ar:help-center_orange-money:007"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_005",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو خياراتي اذا خلصت حزمة الانترنت قبل ما يخلص الشهر؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_mobile-lines:001",
+        "ar:help-center_mobile-lines:002"
+      ],
+      "ranked_ids": [
+        "ar:help-center_mobile-lines:001",
+        "ar:help-center_international-roaming:012",
+        "ar:help-center_international-roaming:009",
+        "ar:help-center_international-roaming:013",
+        "ar:help-center_mobile-lines:002",
+        "ar:help-center_international-roaming:006",
+        "ar:help-center_orange-money:013",
+        "ar:help-center_international-roaming:008",
+        "ar:help-center_international-roaming:010",
+        "ar:help-center_mobile-lines:019"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_006",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو معنى التجوال الدولي، وكيف بقدر اتحكم بفاتورة بيانات التجوال تبعي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_international-roaming:002",
+        "ar:help-center_international-roaming:001"
+      ],
+      "ranked_ids": [
+        "ar:help-center_international-roaming:001",
+        "ar:help-center_international-roaming:013",
+        "ar:help-center_international-roaming:002",
+        "ar:help-center_international-roaming:000",
+        "ar:help-center_international-roaming:012",
+        "ar:help-center_international-roaming:011",
+        "ar:help-center_international-roaming:006",
+        "ar:help-center_international-roaming:005",
+        "ar:help-center_international-roaming:008",
+        "ar:help-center_international-roaming:010"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_007",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو الفرق بين فئة القسيمة الالكترونية وسعرها، وشو العملة المستخدمة للدفع فيها؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:061",
+        "ar:help-center_orange-money:064"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:061",
+        "ar:help-center_orange-money:064",
+        "ar:help-center_orange-money:054",
+        "ar:help-center_orange-money:056",
+        "ar:help-center_orange-money:100",
+        "ar:help-center_orange-money:065",
+        "ar:help-center_orange-money:063",
+        "ar:help-center_orange-money:062",
+        "ar:help-center_bills-payment:002",
+        "ar:help-center_orange-money:057"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 0.5,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "ar_multi_chunk_008",
+      "language": "ar",
+      "type": "multi_chunk",
+      "question": "شو اعمل لو ضاع موبايلي، وكم تكلفة استبدال شريحة الخط؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:024",
+        "ar:help-center_mobile-lines:006"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:013",
+        "ar:help-center_orange-money:024",
+        "ar:help-center_mobile-lines:006",
+        "ar:help-center_bills-payment:010",
+        "ar:help-center_orange-money:051",
+        "ar:help-center_orange-money:020",
+        "ar:help-center_fiber-adsl:011",
+        "ar:help-center_orange-money:060",
+        "ar:help-center_orange-money:059",
+        "ar:help-center_orange-money:076"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.6666666666666666
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.4
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.5,
+          "recall": 1.0,
+          "precision": 0.2
+        }
+      }
+    },
+    {
+      "item_id": "ar_should_refuse_001",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "ما هي عاصمة فرنسا؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_002",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "كيف اطبخ منسف؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_003",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "من فاز بكأس العالم الأخير؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_004",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "هل يدعم خط أورنج شريحة eSIM لجهاز آيفون؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_005",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "هل يوجد عندكم خدمة انترنت منزلي 5G؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_006",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "هل بقدر استخدم شريحة أورنج بهاتف عبر الأقمار الصناعية؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_007",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "كم تبعد الأرض عن القمر؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_should_refuse_008",
+      "language": "ar",
+      "type": "should_refuse",
+      "question": "بقدر ارجع فلوسي اذا ما كنت راضي عن الخدمة بس مش بسبب احتيال؟",
+      "should_refuse": true
+    },
+    {
+      "item_id": "ar_dialect_arabizi_001",
+      "language": "ar",
+      "type": "dialect_arabizi",
+      "question": "شو بدي اعمل لأشحن خطي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:015"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:005",
+        "ar:help-center_orange-money:024",
+        "ar:help-center_international-roaming:002",
+        "ar:help-center_orange-money:052",
+        "ar:help-center_orange-money:020",
+        "ar:help-center_short-codes:015",
+        "ar:help-center_orange-money:060",
+        "ar:help-center_orange-money:047",
+        "ar:help-center_fiber-adsl:016",
+        "ar:help-center_orange-money:023"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "5": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.16666666666666666,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_dialect_arabizi_002",
+      "language": "ar",
+      "type": "dialect_arabizi",
+      "question": "كيف بقدر أعرف رصيدي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:014"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:014",
+        "ar:help-center_mobile-lines:014",
+        "ar:help-center_short-codes:014",
+        "ar:help-center_orange-money:021",
+        "ar:help-center_orange-money:016",
+        "ar:help-center_orange-money:048",
+        "ar:help-center_orange-money:050",
+        "ar:help-center_orange-money:047",
+        "ar:help-center_orange-money:011",
+        "ar:help-center_orange-money:046"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_dialect_arabizi_003",
+      "language": "ar",
+      "type": "dialect_arabizi",
+      "question": "شو اعمل اذا ضاع موبايلي؟",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_orange-money:024"
+      ],
+      "ranked_ids": [
+        "ar:help-center_orange-money:024",
+        "ar:help-center_orange-money:013",
+        "ar:help-center_orange-money:052",
+        "ar:help-center_orange-money:059",
+        "ar:help-center_orange-money:020",
+        "ar:help-center_orange-money:060",
+        "ar:help-center_orange-money:076",
+        "ar:help-center_orange-money:031",
+        "ar:help-center_orange-money:093",
+        "ar:help-center_orange-money:079"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 1.0,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    },
+    {
+      "item_id": "ar_dialect_arabizi_004",
+      "language": "ar",
+      "type": "dialect_arabizi",
+      "question": "shu el code la ma3rifat el rasid",
+      "should_refuse": false,
+      "expected_ids": [
+        "ar:help-center_short-codes:014"
+      ],
+      "ranked_ids": [
+        "ar:help-center_short-codes:007",
+        "ar:help-center_short-codes:008",
+        "ar:help-center_short-codes:014",
+        "ar:help-center_bills-payment:001",
+        "ar:help-center_orange-money:065",
+        "ar:help-center_short-codes:005",
+        "ar:help-center_short-codes:006",
+        "ar:help-center_orange-money:025",
+        "ar:help-center_bills-payment:002",
+        "ar:help-center_orange-money:064"
+      ],
+      "metrics": {
+        "1": {
+          "hit_rate": 0.0,
+          "mrr": 0.0,
+          "recall": 0.0,
+          "precision": 0.0
+        },
+        "3": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.3333333333333333
+        },
+        "5": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.2
+        },
+        "10": {
+          "hit_rate": 1.0,
+          "mrr": 0.3333333333333333,
+          "recall": 1.0,
+          "precision": 0.1
+        }
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "pair_001",
+      "en": {
+        "item_id": "en_exact_value_007",
+        "language": "en",
+        "type": "exact_value",
+        "question": "What is the maximum limit for CliQ transfers per day?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_orange-money:040"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:040",
+          "en:help-center_orange-money:041",
+          "en:help-center_orange-money:086",
+          "en:help-center_orange-money:046",
+          "en:help-center_orange-money:089",
+          "en:help-center_orange-money:038",
+          "en:help-center_orange-money:019",
+          "en:help-center_orange-money:088",
+          "en:help-center_orange-money:043",
+          "en:help-center_international-roaming:001"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_exact_value_002",
+        "language": "ar",
+        "type": "exact_value",
+        "question": "ما هو السقف الاعلى لتحويلات كليك باليوم؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_orange-money:039"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:039",
+          "ar:help-center_orange-money:037",
+          "ar:help-center_orange-money:087",
+          "ar:help-center_orange-money:040",
+          "ar:help-center_orange-money:042",
+          "ar:help-center_orange-money:038",
+          "ar:help-center_orange-money:041",
+          "ar:help-center_fiber-adsl:024",
+          "ar:help-center_bills-payment:001",
+          "ar:help-center_orange-money:033"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_002",
+      "en": {
+        "item_id": "en_simple_factual_008",
+        "language": "en",
+        "type": "simple_factual",
+        "question": "How can I replace my SIM card?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_mobile-lines:007"
+        ],
+        "ranked_ids": [
+          "en:help-center_international-roaming:017",
+          "en:help-center_mobile-lines:007",
+          "en:help-center_orange-money:024",
+          "en:help-center_orange-money:105",
+          "en:help-center_orange-money:025",
+          "en:help-center_orange-money:074",
+          "en:help-center_orange-money:077",
+          "en:help-center_orange-money:073",
+          "en:help-center_orange-money:109",
+          "en:help-center_orange-money:069"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_simple_factual_009",
+        "language": "ar",
+        "type": "simple_factual",
+        "question": "كيف بقدر استبدل شريحة الخط؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_mobile-lines:006"
+        ],
+        "ranked_ids": [
+          "ar:help-center_mobile-lines:006",
+          "ar:help-center_orange-money:025",
+          "ar:help-center_bills-payment:010",
+          "ar:help-center_orange-money:024",
+          "ar:help-center_orange-money:047",
+          "ar:help-center_orange-money:009",
+          "ar:help-center_orange-money:023",
+          "ar:help-center_mobile-lines:014",
+          "ar:help-center_orange-money:060",
+          "ar:help-center_orange-money:014"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_003",
+      "en": {
+        "item_id": "en_simple_factual_009",
+        "language": "en",
+        "type": "simple_factual",
+        "question": "How can I open an Orange Money wallet?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_orange-money:001"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:001",
+          "en:help-center_orange-money:002",
+          "en:help-center_orange-money:004",
+          "en:help-center_orange-money:009",
+          "en:help-center_orange-money:011",
+          "en:help-center_orange-money:051",
+          "en:help-center_orange-money:085",
+          "en:help-center_orange-money:069",
+          "en:help-center_orange-money:092",
+          "en:help-center_orange-money:044"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_simple_factual_003",
+        "language": "ar",
+        "type": "simple_factual",
+        "question": "كيف بقدر افتح محفظة أورنج موني؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_orange-money:001"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:001",
+          "ar:help-center_orange-money:011",
+          "ar:help-center_orange-money:002",
+          "ar:help-center_orange-money:004",
+          "ar:help-center_orange-money:021",
+          "ar:help-center_orange-money:050",
+          "ar:help-center_orange-money:084",
+          "ar:help-center_orange-money:102",
+          "ar:help-center_orange-money:012",
+          "ar:help-center_orange-money:006"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_004",
+      "en": {
+        "item_id": "en_simple_factual_010",
+        "language": "en",
+        "type": "simple_factual",
+        "question": "What can I do with my wallet?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_orange-money:005"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:005",
+          "en:help-center_orange-money:080",
+          "en:help-center_orange-money:029",
+          "en:help-center_orange-money:054",
+          "en:help-center_orange-money:096",
+          "en:help-center_orange-money:011",
+          "en:help-center_orange-money:024",
+          "en:help-center_orange-money:023",
+          "en:help-center_fiber-adsl:012",
+          "en:help-center_orange-money:009"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_simple_factual_004",
+        "language": "ar",
+        "type": "simple_factual",
+        "question": "شو بقدر اعمل بمحفظتي؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_orange-money:005"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:005",
+          "ar:help-center_orange-money:007",
+          "ar:help-center_orange-money:006",
+          "ar:help-center_orange-money:047",
+          "ar:help-center_orange-money:025",
+          "ar:help-center_orange-money:012",
+          "ar:help-center_orange-money:020",
+          "ar:help-center_orange-money:031",
+          "ar:help-center_orange-money:013",
+          "ar:help-center_orange-money:024"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_005",
+      "en": {
+        "item_id": "en_simple_factual_004",
+        "language": "en",
+        "type": "simple_factual",
+        "question": "What is Orange Fiber Features?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_fiber-adsl:008"
+        ],
+        "ranked_ids": [
+          "en:help-center_fiber-adsl:008",
+          "en:help-center_fiber-adsl:001",
+          "en:help-center_fiber-adsl:021",
+          "en:help-center_fiber-adsl:000",
+          "en:help-center_fiber-adsl:006",
+          "en:help-center_fiber-adsl:022",
+          "en:help-center_fiber-adsl:007",
+          "en:help-center_orange-money:063",
+          "en:help-center_fiber-adsl:030",
+          "en:help-center_fiber-adsl:009"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_simple_factual_002",
+        "language": "ar",
+        "type": "simple_factual",
+        "question": "ما هي مميزات خدمة Orange فايبر؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_fiber-adsl:006"
+        ],
+        "ranked_ids": [
+          "ar:help-center_fiber-adsl:006",
+          "ar:help-center_fiber-adsl:001",
+          "ar:help-center_fiber-adsl:004",
+          "ar:help-center_fiber-adsl:018",
+          "ar:help-center_fiber-adsl:003",
+          "ar:help-center_fiber-adsl:005",
+          "ar:help-center_orange-money:005",
+          "ar:help-center_mobile-lines:008",
+          "ar:help-center_orange-money:082",
+          "ar:help-center_orange-money:101"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_006",
+      "en": {
+        "item_id": "en_exact_value_002",
+        "language": "en",
+        "type": "exact_value",
+        "question": "How to unsubscribe from Dandana ring back tone service?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_short-codes:001"
+        ],
+        "ranked_ids": [
+          "en:help-center_short-codes:001",
+          "en:help-center_mobile-lines:013",
+          "en:help-center_international-roaming:012",
+          "en:help-center_fiber-adsl:024",
+          "en:help-center_international-roaming:020",
+          "en:help-center_international-roaming:011",
+          "en:help-center_orange-money:030",
+          "en:help-center_mobile-lines:003",
+          "en:help-center_international-roaming:005",
+          "en:help-center_fiber-adsl:016"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_exact_value_004",
+        "language": "ar",
+        "type": "exact_value",
+        "question": "شو الكود لايقاف خدمة دندنة للنغمات؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_short-codes:001"
+        ],
+        "ranked_ids": [
+          "ar:help-center_short-codes:001",
+          "ar:help-center_mobile-lines:012",
+          "ar:help-center_orange-money:024",
+          "ar:help-center_orange-money:060",
+          "ar:help-center_orange-money:035",
+          "ar:help-center_fiber-adsl:013",
+          "ar:help-center_orange-money:025",
+          "ar:help-center_orange-money:020",
+          "ar:help-center_short-codes:009",
+          "ar:help-center_orange-money:064"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_007",
+      "en": {
+        "item_id": "en_exact_value_003",
+        "language": "en",
+        "type": "exact_value",
+        "question": "How to check the remaining minutes to India?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_short-codes:004"
+        ],
+        "ranked_ids": [
+          "en:help-center_short-codes:004",
+          "en:help-center_short-codes:003",
+          "en:help-center_international-roaming:020",
+          "en:help-center_mobile-lines:013",
+          "en:help-center_mobile-lines:018",
+          "en:help-center_international-roaming:005",
+          "en:help-center_international-roaming:012",
+          "en:help-center_short-codes:014",
+          "en:help-center_orange-money:047",
+          "en:help-center_international-roaming:008"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_exact_value_007",
+        "language": "ar",
+        "type": "exact_value",
+        "question": "شو الكود لمعرفة الدقائق المتبقية للهند؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_short-codes:004"
+        ],
+        "ranked_ids": [
+          "ar:help-center_short-codes:004",
+          "ar:help-center_mobile-lines:012",
+          "ar:help-center_short-codes:003",
+          "ar:help-center_mobile-lines:017",
+          "ar:help-center_short-codes:011",
+          "ar:help-center_short-codes:014",
+          "ar:help-center_short-codes:008",
+          "ar:help-center_short-codes:013",
+          "ar:help-center_international-roaming:005",
+          "ar:help-center_orange-money:040"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_008",
+      "en": {
+        "item_id": "en_informal_004",
+        "language": "en",
+        "type": "informal_english",
+        "question": "whats the code to top up my line with a scratch card",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_short-codes:015"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:085",
+          "en:help-center_orange-money:083",
+          "en:help-center_orange-money:086",
+          "en:help-center_short-codes:015",
+          "en:help-center_orange-money:089",
+          "en:help-center_orange-money:095",
+          "en:help-center_orange-money:098",
+          "en:help-center_orange-money:091",
+          "en:help-center_orange-money:034",
+          "en:help-center_international-roaming:020"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "3": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 0.25,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 0.25,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_exact_value_006",
+        "language": "ar",
+        "type": "exact_value",
+        "question": "شو كود شحن الخط ببطاقة الشحن؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_short-codes:015"
+        ],
+        "ranked_ids": [
+          "ar:help-center_short-codes:015",
+          "ar:help-center_orange-money:084",
+          "ar:help-center_bills-payment:010",
+          "ar:help-center_orange-money:005",
+          "ar:help-center_orange-money:085",
+          "ar:help-center_orange-money:093",
+          "ar:help-center_orange-money:059",
+          "ar:help-center_mobile-lines:012",
+          "ar:help-center_mobile-lines:006",
+          "ar:help-center_short-codes:011"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_009",
+      "en": {
+        "item_id": "en_multi_chunk_001",
+        "language": "en",
+        "type": "multi_chunk",
+        "question": "What are all the different ways I can check my Orange balance?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_short-codes:014",
+          "en:help-center_mobile-lines:015",
+          "en:help-center_orange-money:014"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:014",
+          "en:help-center_mobile-lines:015",
+          "en:help-center_short-codes:014",
+          "en:help-center_international-roaming:011",
+          "en:help-center_international-roaming:008",
+          "en:help-center_orange-money:092",
+          "en:help-center_international-roaming:012",
+          "en:help-center_international-roaming:009",
+          "en:help-center_international-roaming:007",
+          "en:help-center_orange-money:066"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.3333333333333333,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_multi_chunk_001",
+        "language": "ar",
+        "type": "multi_chunk",
+        "question": "شو كل الطرق اللي بقدر فيها اعرف رصيدي مع أورنج؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_short-codes:014",
+          "ar:help-center_mobile-lines:014",
+          "ar:help-center_orange-money:014"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:014",
+          "ar:help-center_short-codes:014",
+          "ar:help-center_mobile-lines:014",
+          "ar:help-center_orange-money:057",
+          "ar:help-center_orange-money:048",
+          "ar:help-center_orange-money:016",
+          "ar:help-center_orange-money:056",
+          "ar:help-center_orange-money:010",
+          "ar:help-center_orange-money:007",
+          "ar:help-center_orange-money:058"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.3333333333333333,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 1.0
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.3
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_010",
+      "en": {
+        "item_id": "en_multi_chunk_004",
+        "language": "en",
+        "type": "multi_chunk",
+        "question": "What exactly is Google Pay, and can I still use my physical card after adding it?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_orange-money:067",
+          "en:help-center_orange-money:076"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:076",
+          "en:help-center_orange-money:067",
+          "en:help-center_orange-money:071",
+          "en:help-center_orange-money:072",
+          "en:help-center_orange-money:068",
+          "en:help-center_orange-money:078",
+          "en:help-center_orange-money:069",
+          "en:help-center_orange-money:101",
+          "en:help-center_orange-money:079",
+          "en:help-center_orange-money:082"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6666666666666666
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.4
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_multi_chunk_003",
+        "language": "ar",
+        "type": "multi_chunk",
+        "question": "شو هي Google Pay، وبضل اقدر استخدم بطاقتي الاصلية بعد ما اضيفها؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_orange-money:066",
+          "ar:help-center_orange-money:075"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:075",
+          "ar:help-center_orange-money:081",
+          "ar:help-center_orange-money:066",
+          "ar:help-center_orange-money:070",
+          "ar:help-center_orange-money:071",
+          "ar:help-center_orange-money:067",
+          "ar:help-center_orange-money:077",
+          "ar:help-center_orange-money:078",
+          "ar:help-center_orange-money:074",
+          "ar:help-center_orange-money:073"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6666666666666666
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.4
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_011",
+      "en": {
+        "item_id": "en_multi_chunk_006",
+        "language": "en",
+        "type": "multi_chunk",
+        "question": "How does international roaming work in general, and how do I control my data bill while roaming?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_international-roaming:002",
+          "en:help-center_international-roaming:001"
+        ],
+        "ranked_ids": [
+          "en:help-center_international-roaming:002",
+          "en:help-center_international-roaming:001",
+          "en:help-center_international-roaming:000",
+          "en:help-center_mobile-lines:021",
+          "en:help-center_international-roaming:012",
+          "en:help-center_international-roaming:005",
+          "en:help-center_international-roaming:011",
+          "en:help-center_international-roaming:008",
+          "en:help-center_orange-money:096",
+          "en:help-center_mobile-lines:013"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6666666666666666
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.4
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_multi_chunk_006",
+        "language": "ar",
+        "type": "multi_chunk",
+        "question": "شو معنى التجوال الدولي، وكيف بقدر اتحكم بفاتورة بيانات التجوال تبعي؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_international-roaming:002",
+          "ar:help-center_international-roaming:001"
+        ],
+        "ranked_ids": [
+          "ar:help-center_international-roaming:001",
+          "ar:help-center_international-roaming:013",
+          "ar:help-center_international-roaming:002",
+          "ar:help-center_international-roaming:000",
+          "ar:help-center_international-roaming:012",
+          "ar:help-center_international-roaming:011",
+          "ar:help-center_international-roaming:006",
+          "ar:help-center_international-roaming:005",
+          "ar:help-center_international-roaming:008",
+          "ar:help-center_international-roaming:010"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.6666666666666666
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.4
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_012",
+      "en": {
+        "item_id": "en_multi_chunk_007",
+        "language": "en",
+        "type": "multi_chunk",
+        "question": "How do I top up my wallet with a bank card, and what does it cost me?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_orange-money:085",
+          "en:help-center_orange-money:089"
+        ],
+        "ranked_ids": [
+          "en:help-center_orange-money:085",
+          "en:help-center_orange-money:083",
+          "en:help-center_orange-money:086",
+          "en:help-center_orange-money:090",
+          "en:help-center_orange-money:095",
+          "en:help-center_orange-money:089",
+          "en:help-center_orange-money:098",
+          "en:help-center_orange-money:091",
+          "en:help-center_orange-money:005",
+          "en:help-center_orange-money:092"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_multi_chunk_004",
+        "language": "ar",
+        "type": "multi_chunk",
+        "question": "كيف بقدر اشحن محفظتي بالبطاقة، وشو الرسوم؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_orange-money:084",
+          "ar:help-center_orange-money:088"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:088",
+          "ar:help-center_orange-money:085",
+          "ar:help-center_orange-money:050",
+          "ar:help-center_short-codes:015",
+          "ar:help-center_orange-money:051",
+          "ar:help-center_orange-money:021",
+          "ar:help-center_orange-money:030",
+          "ar:help-center_orange-money:025",
+          "ar:help-center_orange-money:093",
+          "ar:help-center_orange-money:007"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.1
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_013",
+      "en": {
+        "item_id": "en_multi_chunk_008",
+        "language": "en",
+        "type": "multi_chunk",
+        "question": "What are my options if I run out of my internet bundle before the month ends?",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_mobile-lines:001",
+          "en:help-center_mobile-lines:002"
+        ],
+        "ranked_ids": [
+          "en:help-center_short-codes:009",
+          "en:help-center_mobile-lines:001",
+          "en:help-center_international-roaming:011",
+          "en:help-center_international-roaming:008",
+          "en:help-center_international-roaming:012",
+          "en:help-center_international-roaming:010",
+          "en:help-center_international-roaming:006",
+          "en:help-center_international-roaming:003",
+          "en:help-center_international-roaming:007",
+          "en:help-center_international-roaming:005"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 0.5,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 0.5,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 0.5,
+            "recall": 0.5,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_multi_chunk_005",
+        "language": "ar",
+        "type": "multi_chunk",
+        "question": "شو خياراتي اذا خلصت حزمة الانترنت قبل ما يخلص الشهر؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_mobile-lines:001",
+          "ar:help-center_mobile-lines:002"
+        ],
+        "ranked_ids": [
+          "ar:help-center_mobile-lines:001",
+          "ar:help-center_international-roaming:012",
+          "ar:help-center_international-roaming:009",
+          "ar:help-center_international-roaming:013",
+          "ar:help-center_mobile-lines:002",
+          "ar:help-center_international-roaming:006",
+          "ar:help-center_orange-money:013",
+          "ar:help-center_international-roaming:008",
+          "ar:help-center_international-roaming:010",
+          "ar:help-center_mobile-lines:019"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 1.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 0.5,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.4
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 1.0,
+            "recall": 1.0,
+            "precision": 0.2
+          }
+        }
+      }
+    },
+    {
+      "pair_id": "pair_014",
+      "en": {
+        "item_id": "en_should_refuse_001",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "What is the capital of France?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_001",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "ما هي عاصمة فرنسا؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_015",
+      "en": {
+        "item_id": "en_should_refuse_003",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "Who won the last World Cup?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_003",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "من فاز بكأس العالم الأخير؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_016",
+      "en": {
+        "item_id": "en_should_refuse_004",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "Can I use my Orange SIM card in a satellite phone?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_006",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "هل بقدر استخدم شريحة أورنج بهاتف عبر الأقمار الصناعية؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_017",
+      "en": {
+        "item_id": "en_should_refuse_005",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "Does Orange Jordan offer 5G home internet plans?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_005",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "هل يوجد عندكم خدمة انترنت منزلي 5G؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_018",
+      "en": {
+        "item_id": "en_should_refuse_006",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "Does Orange Jordan support eSIM for iPhone?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_004",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "هل يدعم خط أورنج شريحة eSIM لجهاز آيفون؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_019",
+      "en": {
+        "item_id": "en_should_refuse_007",
+        "language": "en",
+        "type": "should_refuse",
+        "question": "Can I get a refund if I'm just unhappy with the customer service, not because of fraud?",
+        "should_refuse": true
+      },
+      "ar": {
+        "item_id": "ar_should_refuse_008",
+        "language": "ar",
+        "type": "should_refuse",
+        "question": "بقدر ارجع فلوسي اذا ما كنت راضي عن الخدمة بس مش بسبب احتيال؟",
+        "should_refuse": true
+      }
+    },
+    {
+      "pair_id": "pair_020",
+      "en": {
+        "item_id": "en_informal_001",
+        "language": "en",
+        "type": "informal_english",
+        "question": "yo how do i check how much data ive got left",
+        "should_refuse": false,
+        "expected_ids": [
+          "en:help-center_short-codes:014"
+        ],
+        "ranked_ids": [
+          "en:help-center_international-roaming:001",
+          "en:help-center_mobile-lines:020",
+          "en:help-center_orange-money:014",
+          "en:help-center_short-codes:014",
+          "en:help-center_mobile-lines:001",
+          "en:help-center_international-roaming:005",
+          "en:help-center_international-roaming:012",
+          "en:help-center_fiber-adsl:013",
+          "en:help-center_short-codes:004",
+          "en:help-center_orange-money:052"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "3": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 0.25,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 0.25,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      },
+      "ar": {
+        "item_id": "ar_dialect_arabizi_002",
+        "language": "ar",
+        "type": "dialect_arabizi",
+        "question": "كيف بقدر أعرف رصيدي؟",
+        "should_refuse": false,
+        "expected_ids": [
+          "ar:help-center_short-codes:014"
+        ],
+        "ranked_ids": [
+          "ar:help-center_orange-money:014",
+          "ar:help-center_mobile-lines:014",
+          "ar:help-center_short-codes:014",
+          "ar:help-center_orange-money:021",
+          "ar:help-center_orange-money:016",
+          "ar:help-center_orange-money:048",
+          "ar:help-center_orange-money:050",
+          "ar:help-center_orange-money:047",
+          "ar:help-center_orange-money:011",
+          "ar:help-center_orange-money:046"
+        ],
+        "metrics": {
+          "1": {
+            "hit_rate": 0.0,
+            "mrr": 0.0,
+            "recall": 0.0,
+            "precision": 0.0
+          },
+          "3": {
+            "hit_rate": 1.0,
+            "mrr": 0.3333333333333333,
+            "recall": 1.0,
+            "precision": 0.3333333333333333
+          },
+          "5": {
+            "hit_rate": 1.0,
+            "mrr": 0.3333333333333333,
+            "recall": 1.0,
+            "precision": 0.2
+          },
+          "10": {
+            "hit_rate": 1.0,
+            "mrr": 0.3333333333333333,
+            "recall": 1.0,
+            "precision": 0.1
+          }
+        }
+      }
+    }
+  ]
+}

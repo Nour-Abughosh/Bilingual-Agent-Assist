@@ -1,8 +1,12 @@
 import json
+import logging
 import re
+import time
 from pathlib import Path
 
 import tiktoken
+
+logger = logging.getLogger(__name__)
 
 ROOT = Path(__file__).resolve().parent.parent
 RECORDS_PATH = ROOT / "ingested_records.json"
@@ -91,13 +95,22 @@ def chunk_structure_based(sections: list[dict]) -> list[str]:
 
 def chunk_document(strategy: str, full_text: str, sections: list[dict], **params) -> list[str]:
     """The one interface all three strategies sit behind."""
+    t0 = time.time()
     if strategy == "fixed_size":
-        return chunk_fixed_size(full_text, **params)
-    if strategy == "sentence_based":
-        return chunk_sentence_based(full_text, **params)
-    if strategy == "structure_based":
-        return chunk_structure_based(sections)
-    raise ValueError(f"unknown strategy: {strategy!r}")
+        chunks = chunk_fixed_size(full_text, **params)
+    elif strategy == "sentence_based":
+        chunks = chunk_sentence_based(full_text, **params)
+    elif strategy == "structure_based":
+        chunks = chunk_structure_based(sections)
+    else:
+        raise ValueError(f"unknown strategy: {strategy!r}")
+    logger.info(
+        "chunk_document strategy=%s params=%s chunks=%d avg_chars=%.0f %.3fs",
+        strategy, params, len(chunks),
+        (sum(len(c) for c in chunks) / len(chunks)) if chunks else 0.0,
+        time.time() - t0,
+    )
+    return chunks
 
 
 def answer_survives(answer_text: str, chunks: list[str]) -> bool:

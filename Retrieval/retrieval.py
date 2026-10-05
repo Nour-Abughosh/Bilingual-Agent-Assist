@@ -7,6 +7,8 @@ from rank_bm25 import BM25Okapi
 
 from Embedding.embed_store import load_chunks, search as vector_search
 from Ingestion.ingest import normalize_arabic
+from config import EMBEDDING_MODEL, TOP_K
+from concurrent.futures import ThreadPoolExecutor
 
 logger = logging.getLogger(__name__)
 
@@ -81,10 +83,11 @@ def normalize_query_for_embedding(text: str) -> str:
     return _TRAILING_PUNCT_RE.sub("", text.strip()).lower()
 
 
-def vector_search_chunks(query: str, lang: str, top_k: int = 5) -> list[dict]:
+def vector_search_chunks(query: str, lang: str, top_k: int = TOP_K, embedding_model: str | None = None) -> list[dict]:
     t0 = time.time()
+    embedding_model = embedding_model or EMBEDDING_MODEL
     query = normalize_query_for_embedding(query)
-    results = vector_search("multilingual_e5", query, top_k=top_k, language=lang)
+    results = vector_search(embedding_model, query, top_k=top_k, language=lang)
     logger.info("vector_search lang=%s top_k=%d results=%d %.3fs", lang, top_k, len(results), time.time() - t0)
     return [
         {"id": r.payload.get("record_id"), "text": r.payload.get("text"), "metadata": r.payload, "score": r.score}
@@ -100,22 +103,26 @@ def reciprocal_rank_fusion(rankings: list[list[str]], k: int = RRF_K) -> dict[st
     return scores
 
 
-def retrieve(mode: str, query: str, lang: str, top_k: int = 5) -> list[dict]:
+def retrieve(mode: str, query: str, lang: str, top_k: int = TOP_K, embedding_model: str | None = None) -> list[dict]:
     """The one interface. mode is 'vector', 'keyword', or 'hybrid'.
     'hybrid_no_rerank' is still accepted as a synonym for 'hybrid' - no
     reranking ever happens now (see the note above RRF_K), so the two modes
     are identical, but the alias is kept so nothing calling it explicitly
     breaks."""
     if mode == "vector":
-        return vector_search_chunks(query, lang, top_k)
+        return vector_search_chunks(query, lang, top_k, embedding_model)
 
     if mode == "keyword":
         return keyword_search(query, lang, top_k)
 
     if mode in ("hybrid", "hybrid_no_rerank"):
         t0 = time.time()
-        vector_candidates = vector_search_chunks(query, lang, top_k=20)
-        keyword_candidates = keyword_search(query, lang, top_k=20)
+        with ThreadPoolExecutor(max_workers=2) as executor:
+            vector_future = executor.submit(vector_search_chunks, query, lang, top_k=20, embedding_model=embedding_model)
+            keyword_future = executor.submit(keyword_search, query, lang, top_k=20)
+            vector_candidates = vector_future.result()
+            keyword_candidates = keyword_future.result()
+
 
         by_id = {c["id"]: c for c in vector_candidates + keyword_candidates}
         fused_scores = reciprocal_rank_fusion(
@@ -130,6 +137,7 @@ def retrieve(mode: str, query: str, lang: str, top_k: int = 5) -> list[dict]:
         return top20[:top_k]
 
     raise ValueError(f"unknown mode: {mode!r}")
+
 
 
 def retrieve_timed(mode: str, query: str, lang: str, top_k: int = 5) -> tuple[list[dict], float]:
@@ -184,16 +192,20 @@ def evaluate_mode(mode: str, lang: str, queries: list[dict], top_k: int = 5) -> 
 # Landing close to Arabic's 0.80 isn't a coincidence: both now check the
 # exact same signal (multilingual-e5-base cosine similarity), just over a
 # different-language query set.
-RELEVANCE_THRESHOLDS = {"en": 0.82, "ar": 0.80}
+RELEVANCE_THRESHOLDS = {
+    "multilingual_e5": {"en": 0.82, "ar": 0.80},
+    "globitel_bge": {"en": 0.62, "ar": 0.575},
+}
 
 
-def best_relevance_score(query: str, lang: str, hybrid_results: list[dict]) -> float:
+def best_relevance_score(query: str, lang: str, hybrid_results: list[dict], embedding_model: str | None = None) -> float:
     """Neither language is reranked, so there's no rerank_score field to
     trust - both fall back to a dedicated vector-cosine top-1 lookup. Takes
     hybrid_results for interface compatibility with callers built when this
     used to branch per language; it's unused now."""
-    vec = vector_search_chunks(query, lang, top_k=1)
+    vec = vector_search_chunks(query, lang, top_k=1, embedding_model=embedding_model)
     return vec[0]["score"] if vec else 0.0
+
 
 
 _SHORT_CODE_RE = re.compile(r"[*#]\d[\d*#]*[*#]")
@@ -220,7 +232,10 @@ def has_exact_code_match(query: str, hybrid_results: list[dict]) -> bool:
     return any(code in r["text"] for code in codes for r in hybrid_results)
 
 
-def is_relevant(query: str, lang: str, hybrid_results: list[dict]) -> bool:
-    score = best_relevance_score(query, lang, hybrid_results)
-    threshold = RELEVANCE_THRESHOLDS.get(lang, RELEVANCE_THRESHOLDS["en"])
+def is_relevant(query: str, lang: str, hybrid_results: list[dict], embedding_model: str | None = None) -> bool:
+    from config import EMBEDDING_MODEL
+    embedding_model = embedding_model or EMBEDDING_MODEL
+    score = best_relevance_score(query, lang, hybrid_results, embedding_model=embedding_model)
+    thresholds = RELEVANCE_THRESHOLDS[embedding_model]
+    threshold = thresholds.get(lang, thresholds["en"])
     return score >= threshold or has_exact_code_match(query, hybrid_results)

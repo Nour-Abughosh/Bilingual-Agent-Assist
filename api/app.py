@@ -4,6 +4,7 @@ import sys
 from pathlib import Path
 import logging
 import time
+import config
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -33,17 +34,60 @@ PROMPTS_DIR = ROOT / "prompts"
 GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 LLM_MODEL = os.environ.get("MODEL_NAME", "qwen/qwen3.6-27b")
 
-REASONING_EFFORT = "none"
+REASONING_EFFORT = "low"
 MAX_ANSWER_TOKENS = 200
 MAX_QUESTION_CHARS = 2000
 
+# Post-generation defense-in-depth: the relevance gate in ask() decides
+# *before* generation whether a question looks answerable, but a question
+# that's topically adjacent to real content (e.g. "does Orange support
+# eSIM?" retrieving general SIM-card FAQs) can pass that gate even when the
+# specific fact isn't covered. rag_answer_{en,ar}.txt already instructs the
+# model to say so explicitly rather than invent an answer in that case - this
+# detects that honest response so `refused` reflects what was actually said,
+# not just the pre-generation gate's guess. Each pair requires both the
+# "documentation" subject AND a negated coverage verb to co-occur, so a
+# normal answer stating a real negative fact (e.g. "no minimum balance is
+# required") isn't mistaken for a refusal.
+NO_COVERAGE_MARKERS = [
+    ("documentation", (
+        "does not cover", "doesn't cover", "does not contain", "doesn't contain",
+        "does not address", "doesn't address", "does not provide", "doesn't provide",
+        "does not mention", "doesn't mention",
+    )),
+    ("الوثائق", ("لا تغطي", "لا تتضمن", "لا تحتوي", "لا توضح", "لا تذكر")),
+    ("المستندات", ("لا تغطي", "لا تتضمن", "لا تحتوي", "لا توضح", "لا تذكر")),
+]
+
+# globitel_bge measurably under-scores "Orange Fiber" English content
+# specifically (not a general English threshold problem - retrieval still
+# finds the right chunk, hit_rate@5 stays 1.0; it's the confidence score
+# used for the refuse/answer gate that's low). Measured directly: 4 real
+# fiber-topic answerable questions scored 0.5682-0.6806, 2 below the
+# general EN threshold (0.62). A plain lower fiber threshold isn't fully
+# clean either - one should_refuse item (5G home internet) also retrieves
+# fiber-adsl as its top topic, at 0.5919, above the 2 lowest real answers.
+# Safe anyway: answer_indicates_no_coverage() (the post-generation check
+# above) already independently catches that exact item even when this
+# gate lets it through, so lowering this threshold doesn't add real risk,
+# it just moves which layer catches the one overlapping case. EN only -
+# no Arabic fiber-topic data exists yet to justify extending this.
+TOPIC_THRESHOLD_OVERRIDES = {
+    ("en", "fiber-adsl"): 0.56,
+}
+
 app = FastAPI(title="Agent Assist")
 
+QUESTION_CACHE: dict[tuple[str, str], dict] = {}
+
+
+def normalize_question(question: str) -> str:
+    return " ".join(question.strip().lower().split())
 
 class AskRequest(BaseModel):
     question: str
     language: str | None = None
-    top_k: int = 5
+    top_k: int = config.TOP_K
     stream: bool = Field(
         True,
         description=(
@@ -62,6 +106,10 @@ def load_prompt(name: str) -> str:
 
 def build_context(results: list[dict]) -> str:
     return "\n\n".join(f"[{i}] {r['text']}" for i, r in enumerate(results, 1))
+
+
+def answer_indicates_no_coverage(answer: str) -> bool:
+    return any(subject in answer and any(verb in answer for verb in verbs) for subject, verbs in NO_COVERAGE_MARKERS)
 
 
 def build_sources(results: list[dict]) -> list[dict]:
@@ -95,14 +143,19 @@ def rewrite_arabizi_query(query: str) -> str:
     gets shown to the answering LLM and to the agent, unchanged."""
     client = llm_client()
     prompt = load_prompt("arabizi_rewrite").format(query=query)
-    completion = client.chat.completions.create(
-        model=LLM_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        max_tokens=60,
-        stream=False,
-        extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
-    )
+    try:
+        completion = client.chat.completions.create(
+            model=LLM_MODEL,
+            messages=[{"role": "user", "content": prompt}],
+            max_tokens=60,
+            stream=False,
+            extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
+        )
+    except Exception:
+        logger.exception("rewrite_arabizi_query failed query=%r, falling back to the original text", query)
+        return query
     rewritten = completion.choices[0].message.content.strip()
+    logger.info("rewrite_arabizi_query %r -> %r", query, rewritten or query)
     return rewritten or query  # fall back to the original if the LLM returns nothing
 
 
@@ -144,20 +197,25 @@ def error_stream(error_code: str, message: str):
     yield sse_line({"type": "error", "error": error_code, "message": message})
 
 
-def stream_answer(prompt: str, lang: str, meta_extra: dict):
+def stream_answer(prompt: str, lang: str, meta_extra: dict, cache_key: tuple | None = None, request_start: float | None = None):
     t0 = time.time()
+    gen_start = request_start if request_start is not None else t0
     client = llm_client()
 
     yield sse_line({"type": "meta", "detected_language": lang, **meta_extra})
 
-    completion = client.chat.completions.create(
-        model=LLM_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        max_tokens=MAX_ANSWER_TOKENS,
-        stream=True,
-        stream_options={"include_usage": True},
-        extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
-    )
+    try:
+        completion = client.chat.completions.create(
+            model=LLM_MODEL,
+            messages=[{"role": "user", "content": prompt}],
+            max_tokens=MAX_ANSWER_TOKENS,
+            stream=True,
+            stream_options={"include_usage": True},
+            extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
+        )
+    except Exception:
+        logger.exception("stream_answer: LLM call failed model=%s lang=%s", LLM_MODEL, lang)
+        raise
 
     full_answer = ""
     prompt_tokens = 0
@@ -179,25 +237,35 @@ def stream_answer(prompt: str, lang: str, meta_extra: dict):
             reasoning_tokens = (details.reasoning_tokens or 0) if details else 0
 
     logger.info(
-        "stream_answer model=%s lang=%s time_to_first_token=%.3fs total=%.3fs prompt_tokens=%d completion_tokens=%d",
-        LLM_MODEL, lang, first_token_time or 0.0, time.time() - t0, prompt_tokens, completion_tokens,
+        "stream_answer model=%s lang=%s time_to_first_token=%.3fs generation=%.3fs total_request=%.3fs "
+        "prompt_tokens=%d completion_tokens=%d",
+        LLM_MODEL, lang, first_token_time or 0.0, time.time() - t0, time.time() - gen_start,
+        prompt_tokens, completion_tokens,
     )
 
-    yield sse_line(
-        {
-            "type": "done",
-            "answer": full_answer,
-            "token_cost": {
-                "prompt_tokens": prompt_tokens,
-                "completion_tokens": completion_tokens,
-                "reasoning_tokens": reasoning_tokens,
-                "total_tokens": prompt_tokens + completion_tokens,
-            },
+    effective_refused = meta_extra.get("refused", False) or answer_indicates_no_coverage(full_answer)
+    token_cost = {
+        "prompt_tokens": prompt_tokens,
+        "completion_tokens": completion_tokens,
+        "reasoning_tokens": reasoning_tokens,
+        "total_tokens": prompt_tokens + completion_tokens,
+    }
+    if cache_key is not None:
+        QUESTION_CACHE[cache_key] = {
+            "type": "done", "detected_language": lang, **meta_extra,
+            "refused": effective_refused, "answer": full_answer, "token_cost": token_cost,
         }
-    )
+    yield sse_line({"type": "done", "answer": full_answer, "refused": effective_refused, "token_cost": token_cost})
+        
+    
 
+def cached_stream(cached: dict):
+    meta = {k: v for k, v in cached.items() if k not in ("type", "answer", "token_cost")}
+    yield sse_line({"type": "meta", **meta})
+    yield sse_line({"type": "token", "text": cached["answer"]})
+    yield sse_line({"type": "done", "answer": cached["answer"], "token_cost": cached["token_cost"], "cache_hit": True})
 
-def generate_answer(prompt: str, lang: str, meta_extra: dict) -> dict:
+def generate_answer(prompt: str, lang: str, meta_extra: dict, cache_key: tuple | None = None, request_start: float | None = None) -> dict:
     """Non-streaming counterpart to stream_answer() - same prompt, same LLM
     call, but waits for the full completion and returns one JSON object
     instead of an NDJSON stream. Used when the caller sets stream=false
@@ -205,29 +273,39 @@ def generate_answer(prompt: str, lang: str, meta_extra: dict) -> dict:
     can't render a stream of JSON lines as a single document - has something
     it can actually pretty-print."""
     t0 = time.time()
+    gen_start = request_start if request_start is not None else t0
     client = llm_client()
 
-    completion = client.chat.completions.create(
-        model=LLM_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        max_tokens=MAX_ANSWER_TOKENS,
-        stream=False,
-        extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
-    )
+    try:
+        completion = client.chat.completions.create(
+            model=LLM_MODEL,
+            messages=[{"role": "user", "content": prompt}],
+            max_tokens=MAX_ANSWER_TOKENS,
+            stream=False,
+            extra_body={"reasoning_format": "hidden", "reasoning_effort": REASONING_EFFORT},
+        )
+    except Exception:
+        logger.exception("generate_answer: LLM call failed model=%s lang=%s", LLM_MODEL, lang)
+        raise
 
     usage = completion.usage
     details = usage.completion_tokens_details if usage else None
     reasoning_tokens = (details.reasoning_tokens or 0) if details else 0
     logger.info(
-        "generate_answer model=%s lang=%s %.3fs prompt_tokens=%s completion_tokens=%s",
-        LLM_MODEL, lang, time.time() - t0, usage.prompt_tokens if usage else 0, usage.completion_tokens if usage else 0,
+        "generate_answer model=%s lang=%s generation=%.3fs total_request=%.3fs prompt_tokens=%s completion_tokens=%s",
+        LLM_MODEL, lang, time.time() - t0, time.time() - gen_start,
+        usage.prompt_tokens if usage else 0, usage.completion_tokens if usage else 0,
     )
 
-    return {
+    answer = completion.choices[0].message.content
+    effective_refused = meta_extra.get("refused", False) or answer_indicates_no_coverage(answer)
+
+    result = {
         "type": "done",
         "detected_language": lang,
         **meta_extra,
-        "answer": completion.choices[0].message.content,
+        "refused": effective_refused,
+        "answer": answer,
         "token_cost": {
             "prompt_tokens": usage.prompt_tokens if usage else 0,
             "completion_tokens": usage.completion_tokens if usage else 0,
@@ -235,12 +313,18 @@ def generate_answer(prompt: str, lang: str, meta_extra: dict) -> dict:
             "total_tokens": (usage.prompt_tokens + usage.completion_tokens) if usage else 0,
         },
     }
+    if cache_key is not None:
+        QUESTION_CACHE[cache_key] = result 
+    return result
 
 
-def build_response(prompt: str, lang: str, meta_extra: dict, stream: bool):
+def build_response(prompt: str, lang: str, meta_extra: dict, stream: bool, cache_key: tuple | None = None, request_start: float | None = None):
     if stream:
-        return StreamingResponse(stream_answer(prompt, lang, meta_extra), media_type="application/x-ndjson")
-    return generate_answer(prompt, lang, meta_extra)
+        return StreamingResponse(
+            stream_answer(prompt, lang, meta_extra, cache_key, request_start), media_type="application/x-ndjson"
+        )
+    return generate_answer(prompt, lang, meta_extra, cache_key, request_start)
+
 
 
 def error_response(stream: bool, error_code: str, message: str, status_code: int):
@@ -267,37 +351,61 @@ async def ask(req: AskRequest):
         )
 
     lang = req.language if req.language in ("en", "ar") else detect_language(question)
+    logger.info("ask: received lang=%s len=%d stream=%s", lang, len(question), req.stream)
+
+    cache_key = (normalize_question(question), lang)
+    cached = QUESTION_CACHE.get(cache_key)
+    if cached is not None:
+        logger.info("ask: cache hit lang=%s %.3fs", lang, time.time() - t0)
+        if req.stream:
+            return StreamingResponse(cached_stream(cached), media_type="application/x-ndjson")
+        return {**cached, "cache_hit": True}
+    logger.info("ask: cache miss lang=%s", lang)
 
     if looks_like_greeting(question):
         logger.info("ask: greeting short-circuit lang=%s %.3fs", lang, time.time() - t0)
         prompt = load_prompt(f"greeting_{lang}").format(question=question)
         meta_extra = {"sources": [], "retrieved_chunks": [], "relevance_score": None, "refused": False}
-        return build_response(prompt, lang, meta_extra, req.stream)
+        return build_response(prompt, lang, meta_extra, req.stream, None, t0)
 
     if looks_like_closing(question):
         logger.info("ask: closing short-circuit lang=%s %.3fs", lang, time.time() - t0)
         prompt = load_prompt(f"closing_{lang}").format(question=question)
         meta_extra = {"sources": [], "retrieved_chunks": [], "relevance_score": None, "refused": False}
-        return build_response(prompt, lang, meta_extra, req.stream)
+        return build_response(prompt, lang, meta_extra, req.stream, None, t0)
 
     arabizi = lang == "ar" and looks_like_arabizi(question)
-    if arabizi:
-        results, relevance_score = retrieve_arabizi(question, lang, req.top_k)
-    else:
-        results = retrieve("hybrid", question, lang, top_k=req.top_k)
-        relevance_score = best_relevance_score(question, lang, results)
-    is_relevant = relevance_score >= RELEVANCE_THRESHOLDS.get(
-        lang, RELEVANCE_THRESHOLDS["en"]
-    ) or has_exact_code_match(question, results)
+    try:
+        if arabizi:
+            results, relevance_score = retrieve_arabizi(question, lang, req.top_k)
+        else:
+            results = retrieve("hybrid", question, lang, top_k=req.top_k)
+            relevance_score = best_relevance_score(question, lang, results)
+    except Exception:
+        logger.exception("ask: retrieval failed lang=%s arabizi=%s", lang, arabizi)
+        raise
+
+    thresholds = RELEVANCE_THRESHOLDS[config.EMBEDDING_MODEL]
+    threshold_used = thresholds.get(lang, thresholds["en"])
+    top_topic = results[0]["metadata"].get("topic") if results else None
+    topic_override = TOPIC_THRESHOLD_OVERRIDES.get((lang, top_topic))
+    if topic_override is not None:
+        threshold_used = topic_override
+    code_match = has_exact_code_match(question, results)
+    is_relevant = relevance_score >= threshold_used or code_match
+
     logger.info(
-        "ask: retrieval done lang=%s arabizi=%s len=%d relevance_score=%.4f refused=%s %.3fs",
-        lang, arabizi, len(question), relevance_score, not is_relevant, time.time() - t0,
+        "ask: retrieval done lang=%s arabizi=%s len=%d embedding_model=%s relevance_score=%.4f "
+        "threshold=%.4f top_topic=%s topic_override=%s code_match=%s refused=%s %.3fs",
+        lang, arabizi, len(question), config.EMBEDDING_MODEL, relevance_score,
+        threshold_used, top_topic, topic_override is not None, code_match, not is_relevant, time.time() - t0,
     )
 
     if not is_relevant:
         prompt = load_prompt(f"refusal_{lang}").format(question=question)
         meta_extra = {"sources": [], "retrieved_chunks": [], "relevance_score": relevance_score, "refused": True}
-        return build_response(prompt, lang, meta_extra, req.stream)
+        return build_response(prompt, lang, meta_extra, req.stream, cache_key, t0)
+
 
     prompt = load_prompt(f"rag_answer_{lang}").format(context=build_context(results), question=question)
     meta_extra = {
@@ -306,4 +414,5 @@ async def ask(req: AskRequest):
         "relevance_score": relevance_score,
         "refused": False,
     }
-    return build_response(prompt, lang, meta_extra, req.stream)
+    return build_response(prompt, lang, meta_extra, req.stream, cache_key, t0)
+

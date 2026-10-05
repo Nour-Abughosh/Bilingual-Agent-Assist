@@ -33,3 +33,5 @@ EXPOSE 8000
 # 0.0.0.0, not 127.0.0.1 - binding to localhost inside the container would
 # make it unreachable from outside, even with the port mapping in place.
 CMD ["uvicorn", "api.app:app", "--host", "0.0.0.0", "--port", "8000"]
+
+COPY config.py .

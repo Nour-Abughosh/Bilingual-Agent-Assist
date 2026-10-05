@@ -45,6 +45,35 @@ MODELS = {
         "collection": "agent_assist_openai_small",
         "e5_style": False,
     },
+        "globitel_bge": {
+        "type": "globitel",
+        "name": os.environ.get("GLOBITEL_EMBEDDING_MODEL_NAME", "globitelai-bge"),
+        "dim": 1024,
+        "collection": "agent_assist_globitel_bge",
+        "e5_style": False,
+    },
+        "e1_fixed_250": {
+        "type": "local",
+        "name": "intfloat/multilingual-e5-base",
+        "dim": 768,
+        "collection": "agent_assist_e1_fixed_250",
+        "e5_style": True,
+    },
+    "e1_fixed_500": {
+        "type": "local",
+        "name": "intfloat/multilingual-e5-base",
+        "dim": 768,
+        "collection": "agent_assist_e1_fixed_500",
+        "e5_style": True,
+    },
+    "e1_fixed_750": {
+        "type": "local",
+        "name": "intfloat/multilingual-e5-base",
+        "dim": 768,
+        "collection": "agent_assist_e1_fixed_750",
+        "e5_style": True,
+    },
+
 }
 
 # https://openai.com/api/pricing/ - text-embedding-3-small, as of writing
@@ -108,21 +137,44 @@ def embed_openai(texts: list[str], model_name: str) -> tuple[list[list[float]], 
         total_tokens += resp.usage.total_tokens
     return all_embeddings, total_tokens
 
+def embed_globitel(texts: list[str], model_name: str) -> tuple[list[list[float]], int]:
+    api_key = os.environ.get("GLOBITEL_EMBEDDING_API_KEY")
+    if not api_key:
+        raise RuntimeError("GLOBITEL_EMBEDDING_API_KEY is not set - skipping the hosted model")
+    from openai import OpenAI
+
+    client = OpenAI(api_key=api_key, base_url="https://services.globitel.com:55200/embeddings/v1")
+    all_embeddings = []
+    total_tokens = 0
+    batch_size = 100
+    for i in range(0, len(texts), batch_size):
+        batch = texts[i : i + batch_size]
+        resp = client.embeddings.create(model=model_name, input=batch)
+        all_embeddings.extend([d.embedding for d in resp.data])
+        total_tokens += resp.usage.total_tokens
+    return all_embeddings, total_tokens
+
 
 def embed_texts(model_key: str, texts: list[str], is_query: bool = False) -> tuple[list[list[float]], int]:
-    """One interface for all 3 models. Returns (embeddings, tokens_used) -
+    """One interface for all models. Returns (embeddings, tokens_used) -
     tokens_used is 0 for local models (no per-token API cost)."""
     cfg = MODELS[model_key]
     t0 = time.time()
     if cfg["type"] == "local":
         result = embed_local(cfg["name"], texts, is_query, cfg["e5_style"]), 0
-    else:
+    elif cfg["type"] == "openai":
         result = embed_openai(texts, cfg["name"])
+    elif cfg["type"] == "globitel":
+        result = embed_globitel(texts, cfg["name"])
+    else:
+        raise ValueError(f"unknown model type: {cfg['type']!r}")
     logger.info(
         "embed_texts model=%s texts=%d is_query=%s %.3fs",
         model_key, len(texts), is_query, time.time() - t0,
     )
     return result
+
+
 
 
 def ensure_collection(client: QdrantClient, name: str, dim: int) -> None:
@@ -245,7 +297,7 @@ if __name__ == "__main__":
     chunks = load_chunks()
     print(f"Loaded {len(chunks)} chunks from {RECORDS_PATH.name}")
 
-    for model_key in ("minilm_en", "multilingual_e5", "openai_small"):
+    for model_key in ("minilm_en", "multilingual_e5", "openai_small", "globitel_bge"):
         print(f"\n=== {model_key} ===")
         try:
             stats = embed_and_store(model_key, chunks)

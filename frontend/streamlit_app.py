@@ -25,7 +25,7 @@ with st.sidebar:
     api_url = st.text_input("API URL", value="http://localhost:8000")
     language = st.selectbox("Language", ["Auto-detect", "English", "Arabic"])
     language_param = {"Auto-detect": None, "English": "en", "Arabic": "ar"}[language]
-    top_k = st.slider("Chunks to retrieve (top_k)", min_value=1, max_value=10, value=5)
+    top_k = st.slider("Chunks to retrieve (top_k)", min_value=1, max_value=10, value=4)  # matches config.TOP_K
     st.divider()
     if st.button("Clear conversation"):
         st.session_state.history = []

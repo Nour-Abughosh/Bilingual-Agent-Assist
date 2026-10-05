@@ -1,0 +1,985 @@
+[
+  {
+    "en_id": "en_simple_factual_001",
+    "question": "What types of credit cards are accepted ?",
+    "expected_answer": "Visa and MasterCard debit and credit. (Cards must be activated for online transactions).",
+    "source_file": "help-center_bills-payment.html",
+    "section": "What types of credit cards are accepted ?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_002",
+    "question": "What services can I pay bills for?",
+    "expected_answer": "Mobile, Fixed, Internet Everywhere, ADSL/Fiber and Bait Al Aileh convergent offers.",
+    "source_file": "help-center_bills-payment.html",
+    "section": "What services can I pay bills for?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_003",
+    "question": "What is Orange Fiber?",
+    "expected_answer": "Orange Fiber is offering an Internet connection speed that’s up to 1000 megabits per second, along with a service like no other.",
+    "source_file": "help-center_fiber-adsl.html",
+    "section": "What is Orange Fiber?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_004",
+    "question": "What is Orange Fiber Features?",
+    "expected_answer": "• High speed internet ( up to 1GB ) • Unlimited download capacity • Secured internet connection • Special experience when using all kind of application",
+    "source_file": "help-center_fiber-adsl.html",
+    "section": "What is Orange Fiber Features?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_005",
+    "question": "What is Roaming Data Bill Control Feature (Anti-Bill shock)?",
+    "expected_answer": "Anti-Bill shock: It is a service which will protect you while roaming from having high bills from data roaming, by defining a specific limit on consumption.",
+    "source_file": "help-center_international-roaming.html",
+    "section": "Roaming Data Bill Control",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_006",
+    "question": "How can I subscribe to roaming the service?",
+    "expected_answer": "The service is active for all Pay as You Go customers. If you are a Pay Monthly customer, please visit one of our shops, as a deposit amount is required",
+    "source_file": "help-center_international-roaming.html",
+    "section": "International Roaming",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_007",
+    "question": "What is Data carry over feature?",
+    "expected_answer": "Enjoy carrying over the remaining internet bundle from this month’s bundle to the next month only, with our data carry over feature when renewing on time or earlier.",
+    "source_file": "help-center_mobile-lines.html",
+    "section": "What is Data carry over feature?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_008",
+    "question": "How can I replace my SIM card?",
+    "expected_answer": "You can replace your SIM card by visiting one of our Orange shops.",
+    "source_file": "help-center_mobile-lines.html",
+    "section": "SIM Card replacement",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_009",
+    "question": "How can I open an Orange Money wallet?",
+    "expected_answer": "It is now possible to open an Orange Money wallet free of charge while at home through self-registration and have your wallet activated automatically so that you can receive your salary, pay for your basic needs such as bread, medicine, and groceries, refill your Orange Prepaid lines, pay your Orange Postpaid bills and send and receive money easily. Through your mobile (self-registration): You can open your account by following the below steps: Download the app from the Google Play Store , Apple Store , or HUAWEI AppGallery directly to your mobile phone Create your profile using the self-registration on the mobile app Add your phone number and your personal information Take a picture of your ID (Front & Back) After that you will receive a SMS that Orange Money Wallet is created successfully Visit any of authorized Points of Sale or partners (full registration process) you need to fill the opening wallet form and provide the required documents",
+    "source_file": "help-center_orange-money.html",
+    "section": "How can I open an Orange Money wallet?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_010",
+    "question": "What can I do with my wallet?",
+    "expected_answer": "Refill Orange prepaid accounts Pay Orange Postpaid bills Merchant Payment Access all eFAWATEERcom services “more than 200 billers” Send local and international money transfers Cash In / out through Orange shops, authorized points of sale, partners and Housing Bank ATM’s & all local ATMS’s Shop online and use your companion card while traveling Pay through the QR code Purchase Electronic Vouchers",
+    "source_file": "help-center_orange-money.html",
+    "section": "What can I do with my wallet?",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_011",
+    "question": "How can I get the Missed call Alert (MCA)” service?",
+    "expected_answer": "*130#: Missed call Alert (MCA)” service. Press *130# for “ Missed call Alert (MCA)” service.",
+    "source_file": "help-center_short-codes.html",
+    "section": "Missed call Alert (MCA)” service",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_simple_factual_012",
+    "question": "How can I control my out of bundle internet consumption?",
+    "expected_answer": "979: to control your out of bundle internet consumption. Press *979# to control your out of bundle internet consumption.",
+    "source_file": "help-center_short-codes.html",
+    "section": "to control your out of bundle internet consumption",
+    "language": "en",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_001",
+    "question": "What are the exact contact details for Orange Money inquiries, suggestions, and complaints?",
+    "expected_answer": "Call From Orange 1441(or) from other networks 0777700141 Send to WhatsApp 0777700141 Orangemoney.care@Orange.com",
+    "source_file": "help-center_orange-money.html",
+    "section": "For inquiries, suggestions and complaints",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_002",
+    "question": "How to unsubscribe from Dandana ring back tone service?",
+    "expected_answer": "*949#: unsubscribe from Dandana ring back tone service. Press *949# to unsubscribe from Dandana ring back tone service",
+    "source_file": "help-center_short-codes.html",
+    "section": "unsubscribe from Dandana ring back tone service",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_003",
+    "question": "How to check the remaining minutes to India?",
+    "expected_answer": "*155*11#: check the remaining minutes to India. Press *155*11# to check the remaining minutes to India",
+    "source_file": "help-center_short-codes.html",
+    "section": "check the remaining minutes to India",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_004",
+    "question": "What if i purchased an Electronic Voucher but couldn’t redeem it on the desired platform?",
+    "expected_answer": "Please call 1441 from Orange or 0777700141 from other networks and we will be more than happy to help you",
+    "source_file": "help-center_orange-money.html",
+    "section": "What if i purchased an Electronic Voucher but couldn’t redeem it on the desired platform?",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_005",
+    "question": "Are there any monthly or yearly fees paid to keep my wallet open?",
+    "expected_answer": "No, there are no monthly or yearly fees, but you need to keep your wallet active by making any transaction, because if it stayed inactive for 1 year it will be frozen and changed to dormant automatically & the then you should pay a Frozen wallet fee 2 JD’s per month",
+    "source_file": "help-center_orange-money.html",
+    "section": "Are there any monthly or yearly fees paid to keep my wallet open?",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_006",
+    "question": "What are the fees for top up service?",
+    "expected_answer": "The service limits and fees: Wallet Top-Up through Card – Fees Up to 150 JOD per transaction: Fee = 3.50 JOD More than 150–250 JOD per transaction: Fee = 7.00 JOD Limits : One transaction per day with a maximum amount of 250 JOD",
+    "source_file": "help-center_orange-money.html",
+    "section": "What are the fees for using this service?",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_007",
+    "question": "What is the maximum limit for CliQ transfers per day?",
+    "expected_answer": "We apply the same local transfers limit, which is 10 transfers per day",
+    "source_file": "help-center_orange-money.html",
+    "section": "What is the maximum limit for CliQ transfers per day?",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_exact_value_008",
+    "question": "Can I receive Calls While Roaming?",
+    "expected_answer": "You can receive calls while roaming for 10 piaster / minute after finishing the built in bundle",
+    "source_file": "help-center_mobile-lines.html",
+    "section": "Receiving Calls While Roaming",
+    "language": "en",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_001",
+    "question": "What are all the different ways I can check my Orange balance?",
+    "expected_answer": "Press *155# to check your balance and remaining bundles. Alternatively, send the word \"List\" on WhatsApp to 0777700177, select \"Self-Services\", choose \"Know Your Balance\"... Your main balance, calls and internet details are now available to you! You can also check your balance anytime through the Orange Money mobile application and USSD menu.",
+    "source_file": [
+      "help-center_short-codes.html",
+      "help-center_mobile-lines.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "Check your Balance",
+      "Easy steps to check your balance with Orange?",
+      "How can I check my account balance?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "hard",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_002",
+    "question": "Is fiber better than ADSL, and what happens to my old plan if I switch?",
+    "expected_answer": "Fiber optic is the fastest Internet option available; it is not shared and provides far greater speeds to enhance your experience. The old offers will not be available any more for new sale.",
+    "source_file": [
+      "help-center_fiber-adsl.html",
+      "help-center_fiber-adsl.html"
+    ],
+    "section": [
+      "What’s better … Fiber optic, ADSL or 4G?",
+      "What will happen to the old offers?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_003",
+    "question": "What phone do I need for Digital Voice, and is my area even covered?",
+    "expected_answer": "You can use any normal phone handset wired or wireless, excluding the very old rotary types of handsets. Coverage: Yes, for fiber subscribers who don’t have a home land line.",
+    "source_file": [
+      "help-center_fiber-adsl.html",
+      "help-center_fiber-adsl.html"
+    ],
+    "section": [
+      "What type of phone handset I need to use with Digital Voice service?",
+      "Is my area covered with Digital Voice service?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_004",
+    "question": "What exactly is Google Pay, and can I still use my physical card after adding it?",
+    "expected_answer": "Google Pay is a fast, simple, and secure way to pay using your Android mobile device... Yes, your physical Orange Money Visa Card will continue to work as usual. Google Pay is just an additional, convenient way to pay.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "What is Google Pay?",
+      "Can I still use my physical Orange Money Visa Card after adding it to Google Pay?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_005",
+    "question": "What is CliQ and how many transfers can I do per day with it?",
+    "expected_answer": "CliQ is a system for instant payments. It is owned and operated by JoPACC. The system enables the instant transfer of money. We apply the same local transfers limit, which is 10 transfers per day.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "What is CliQ?",
+      "What is the maximum limit for CliQ transfers per day?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_006",
+    "question": "How does international roaming work in general, and how do I control my data bill while roaming?",
+    "expected_answer": "International Roaming Service allows you to use your mobile phone to make calls while abroad... Anti-Bill shock protects you while roaming from having high bills from data roaming, by defining a specific limit on consumption (default 500 JD, adjustable between 10-10,000 JD via Max it or by dialing *979#).",
+    "source_file": [
+      "help-center_international-roaming.html",
+      "help-center_international-roaming.html"
+    ],
+    "section": [
+      "International Roaming",
+      "Roaming Data Bill Control"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "hard",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_007",
+    "question": "How do I top up my wallet with a bank card, and what does it cost me?",
+    "expected_answer": "Login to your Orange Money wallet. Choose \"Wallet top up\" icon from the main page. Enter the amount, fill card info. Confirm top up. Fees: up to 150 JOD per transaction, fee = 3.50 JOD; more than 150-250 JOD per transaction, fee = 7.00 JOD. Limit: one transaction per day, maximum 250 JOD.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "How can I top up my wallet through a bank Card?",
+      "What are the fees for using this service?"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_multi_chunk_008",
+    "question": "What are my options if I run out of my internet bundle before the month ends?",
+    "expected_answer": "You can carry over the remaining internet bundle from this month's bundle to the next month if you renew on time or earlier (Data Carry Over). Alternatively, Always-on data gives you free access to the internet at a reduced speed once you use up all your internet bundles, and you can restore full speed by renewing your subscription or buying an internet bundle.",
+    "source_file": [
+      "help-center_mobile-lines.html",
+      "help-center_mobile-lines.html"
+    ],
+    "section": [
+      "What is Data carry over feature?",
+      "Always-on data feature"
+    ],
+    "language": "en",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_should_refuse_001",
+    "question": "What is the capital of France?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_002",
+    "question": "How do I bake a chocolate cake?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_003",
+    "question": "Who won the last World Cup?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_004",
+    "question": "Can I use my Orange SIM card in a satellite phone?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_005",
+    "question": "Does Orange Jordan offer 5G home internet plans?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_006",
+    "question": "Does Orange Jordan support eSIM for iPhone?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_007",
+    "question": "Can I get a refund if I'm just unhappy with the customer service, not because of fraud?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_should_refuse_008",
+    "question": "What's the dialing code to call Antarctica?",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "en",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "en_id": "en_informal_001",
+    "question": "yo how do i check how much data ive got left",
+    "expected_answer": "Press *155# to check your balance and remaining bundles.",
+    "source_file": "help-center_short-codes.html",
+    "section": "Check your Balance",
+    "language": "en",
+    "type": "informal_english",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_informal_002",
+    "question": "my phone got stolen, what happens to my wallet now",
+    "expected_answer": "Please call the customer service center immediately at 0777700141 or 1441 or through any of our Orange shops to deactivate your wallet. Once you replaced the SIM you can reactivate the wallet by calling customer service center, or through Orange shops",
+    "source_file": "help-center_orange-money.html",
+    "section": "What should I do if my mobile phone is lost or stolen?",
+    "language": "en",
+    "type": "informal_english",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_informal_003",
+    "question": "so if i put my card on google pay can i still use the actual plastic card",
+    "expected_answer": "Yes. Your physical Orange Money Visa Card will continue to work as usual. Google Pay is just an additional, convenient way to pay.",
+    "source_file": "help-center_orange-money.html",
+    "section": "Can I still use my physical Orange Money Visa Card after adding it to Google Pay?",
+    "language": "en",
+    "type": "informal_english",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "en_id": "en_informal_004",
+    "question": "whats the code to top up my line with a scratch card",
+    "expected_answer": "Press *150* insert scratch card number and then # to refill your balance.",
+    "source_file": "help-center_short-codes.html",
+    "section": "150 Refill your Balance",
+    "language": "en",
+    "type": "informal_english",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_001",
+    "question": "ما هي خدمة Orange فايبر؟",
+    "expected_answer": "خدمه Orange فايبر تقدم سرعه اتصال بالانترنت تصل الى 1000 ميجابت في الثانيه ، جنبا الى جنب مع خدمه لا مثيل لها.",
+    "source_file": "help-center_fiber-adsl.html",
+    "section": "ما هي خدمه Orange فايبر ؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_002",
+    "question": "ما هي مميزات خدمة Orange فايبر؟",
+    "expected_answer": "سعه تحميل غير محدوده، انترنت بحمايه كبيره، انترنت ثابت وفائق السرعه، تجربه متميزه لدى استخدام كافه انواع التطبيقات",
+    "source_file": "help-center_fiber-adsl.html",
+    "section": "ما هي مميزات خدمه Orange فايبر؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_003",
+    "question": "كيف بقدر افتح محفظة أورنج موني؟",
+    "expected_answer": "هلا صار بامكانك تفتح محفظه Orange Money مجانا وانت بالبيت وتقوم بعمليه التسجيل الذاتي لتفعل محفظتك تلقائيا... نزل التطبيق من Apple Store، Play Store او HUAWEI AppGallery، انشئ ملفك الشخصي، ادخل رقم موبايلك ومعلوماتك الشخصيه.",
+    "source_file": "help-center_orange-money.html",
+    "section": "كيف بقدر افتح محفظه Orange Money؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_004",
+    "question": "شو بقدر اعمل بمحفظتي؟",
+    "expected_answer": "اعاده شحن حسابات Orange المدفوعه مسبقا، دفع فواتير Orange، الدفع للمشتريات، الوصول لكل خدمات eFAWATEERcom، ارسال الحوالات المحليه والدوليه، السحب والايداع من خلال معارض Orange، التسوق اونلاين، الدفع عن طريق رمز QR، شراء القسائم الالكترونيه.",
+    "source_file": "help-center_orange-money.html",
+    "section": "شو بقدر اعمل بمحفظتي؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_005",
+    "question": "ما هي انواع بطاقات الائتمان المقبولة؟",
+    "expected_answer": "فيزا و ماستر كارد (debit and credit) (البطاقه يجب ان تكون مفعله للشراء عبر الانترنت).",
+    "source_file": "help-center_bills-payment.html",
+    "section": "ما هي انواع بطاقات الائتمان المقبوله ؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_006",
+    "question": "ما هي الخدمات التي يمكنني سداد فواتيرها؟",
+    "expected_answer": "عروض الجوال والثابت والانترنت في كل مكان و ADSL / الالياف وبيت العيله المتقاربه",
+    "source_file": "help-center_bills-payment.html",
+    "section": "ما هي الخدمات التي يمكنني سداد فواتيرها؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_007",
+    "question": "شو معنى خدمة التجوال الدولي؟",
+    "expected_answer": "التجوال الدولي: عباره عن خدمه تسمح لك باستخدام هاتفك الخلوي خلال تواجدك خارج الاردن، حيث باستطاعتك ارسال و استقبال المكالمات و الرسائل (SMS) و تصفح الانترنت.",
+    "source_file": "help-center_international-roaming.html",
+    "section": "التجوال الدولي",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_008",
+    "question": "ما هي ميزة ترحيل حزم الانترنت؟",
+    "expected_answer": "بتقدر تستفيد من ترحيل المتبقي من حزمه الانترنت الاساسيه للشهر التالي لما تجدد اشتراكك بموعده او في اي وقت قبل انتهاء وقت الاشتراك الشهري",
+    "source_file": "help-center_mobile-lines.html",
+    "section": "ما هي ميزه ترحيل حزم الانترنت؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_009",
+    "question": "كيف بقدر استبدل شريحة الخط؟",
+    "expected_answer": "يمكنك استبدال شريحه الخط عن طريق زياره احد معارض Orange بقيمه 3 دنانير (غير شامله الضريبه)",
+    "source_file": "help-center_mobile-lines.html",
+    "section": "استبدال شريحه الخط",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_010",
+    "question": "شو هي القسائم الالكترونية؟",
+    "expected_answer": "القسائم الالكترونيه هي بطاقات مدفوعه مسبقا مشحونه بمبلغ معين بتقدر من خلالها تشتري تستخدم وتنزل التطبيقات او الالعاب او الفيديوهات او المحتويات المفضله.",
+    "source_file": "help-center_orange-money.html",
+    "section": "شو هي القسائم الكترونيه؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_011",
+    "question": "ما هو نظام كليك؟",
+    "expected_answer": "كليك هو نظام للدفع الفوري تمتلكه وتديره شركه جوباك. ويتيح النظام التحويل الفوري للاموال",
+    "source_file": "help-center_orange-money.html",
+    "section": "ما هو نظام كليك؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_simple_factual_012",
+    "question": "ما هي خدمة ادارة الرقم السري (PIN Management)؟",
+    "expected_answer": "اداره الرقم السري هي خدمه تتيح لك اداره الرقم السري لبطاقتك مباشره من خلال تطبيق محفظه Orange Money، وتشمل: اظهار الرقم السري للبطاقه، تغيير الرقم السري للبطاقه، فك تعليق الرمز السري للبطاقه.",
+    "source_file": "help-center_orange-money.html",
+    "section": "ما هي خدمه اداره الرقم السري (PIN Management) ؟",
+    "language": "ar",
+    "type": "simple_factual",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_001",
+    "question": "كم رسوم فتح محفظة أورنج موني؟",
+    "expected_answer": "عمليه فتح محفظه Orange Money مجانيه.",
+    "source_file": "help-center_orange-money.html",
+    "section": "كم رسوم فتح محفظه Orange Money؟",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_002",
+    "question": "ما هو السقف الاعلى لتحويلات كليك باليوم؟",
+    "expected_answer": "يطبق سقف الحوالات المحليه و هي 10 تحويلات باليوم",
+    "source_file": "help-center_orange-money.html",
+    "section": "ما هو السقف الاعلى لحولات كليك باليوم؟",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_003",
+    "question": "كم تكلفة ارسال حوالة دولية من محفظتي؟",
+    "expected_answer": "رسوم ارسال الحوالات من المحفظه تعتمد على البلد المرسل له وقيمه الحواله",
+    "source_file": "help-center_orange-money.html",
+    "section": "كم تكلفه ارسال حواله دوليه من محفظتي؟",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_004",
+    "question": "شو الكود لايقاف خدمة دندنة للنغمات؟",
+    "expected_answer": "*949#: لايقاف خدمه دندنه للنغمات. لايقاف خدمه دندنه للنغمات اضغط *949#",
+    "source_file": "help-center_short-codes.html",
+    "section": "لايقاف خدمه دندنه للنغمات",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_005",
+    "question": "شو الكود لمعرفة رصيدي؟",
+    "expected_answer": "155: اعرف رصيدك. لمعرفه الرصيد والحزم المتبقيه اضغط *155#",
+    "source_file": "help-center_short-codes.html",
+    "section": "اعرف رصيدك",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_006",
+    "question": "شو كود شحن الخط ببطاقة الشحن؟",
+    "expected_answer": "150: 150 اشحن خطك. لتشحن خطك او اي خط Orange اضغط *150* رقم بطاقه الشحن #",
+    "source_file": "help-center_short-codes.html",
+    "section": "150 اشحن خطك",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_007",
+    "question": "شو الكود لمعرفة الدقائق المتبقية للهند؟",
+    "expected_answer": "*155*11#: لمعرفه الحزم المتبقيه للهند. لمعرفه الحزم المتبقيه للهند اضغط *155*11#",
+    "source_file": "help-center_short-codes.html",
+    "section": "لمعرفه الحزم المتبقيه للهند",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_exact_value_008",
+    "question": "كم تبلغ تكلفة خدمة الاتصال الصوتي الرقمي؟",
+    "expected_answer": "الخدمه مشموله باشتراكك الشهري في خدمه الفايبر دون ايه رسوم اضافيه.",
+    "source_file": "help-center_fiber-adsl.html",
+    "section": "كم تبلغ تكلفه خدمه الاتصال الصوتي الرقمي ؟",
+    "language": "ar",
+    "type": "exact_value",
+    "difficulty": "easy",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_001",
+    "question": "شو كل الطرق اللي بقدر فيها اعرف رصيدي مع أورنج؟",
+    "expected_answer": "لمعرفه الرصيد والحزم المتبقيه اضغط *155#. او ارسل كلمه \"قائمه\" على واتساب على 0777700177، اختار \"الخدمات الذاتيه\"، اختار \"اعرف رصيدك\". او بتقدر تشوف رصيدك باي وقت من خلال تطبيق Orange Money وقائمه USSD.",
+    "source_file": [
+      "help-center_short-codes.html",
+      "help-center_mobile-lines.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "اعرف رصيدك",
+      "كيف تعرف قيمه رصيدك مع Orange ؟",
+      "كيف بقدر اعرف رصيد حسابي؟"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "hard",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_002",
+    "question": "هل بحتاج جهاز مودم جديد اذا حولت من ADSL لأورنج فايبر، وشو صار بالعروض القديمة؟",
+    "expected_answer": "نعم, الاجهزه متوفره مجانا مع كل عروض Orange فايبر. تم ايقاف بيع العروض القديمه.",
+    "source_file": [
+      "help-center_fiber-adsl.html",
+      "help-center_fiber-adsl.html"
+    ],
+    "section": [
+      "هل ساحتاج جهاز مودم جديد؟",
+      "ماذا سوف يحصل للعروض القديمه ؟"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_003",
+    "question": "شو هي Google Pay، وبضل اقدر استخدم بطاقتي الاصلية بعد ما اضيفها؟",
+    "expected_answer": "Google Pay هي وسيله دفع سريعه، بسيطه وامنه باستخدام هاتفك الذي يعمل بنظام اندرويد... نعم، ستبقى بطاقه Orange Money Visa البلاستيكيه تعمل بشكل طبيعي, Google Pay هو فقط وسيله اضافيه ومريحه للدفع.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "ما هي Google Pay ؟",
+      "هل يمكنني الاستمرار في استخدام البطاقه البلاستيكيه بعد اضافتها الى Google Pay؟"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_004",
+    "question": "كيف بقدر اشحن محفظتي بالبطاقة، وشو الرسوم؟",
+    "expected_answer": "سجل الدخول الى محفظه Orange Money، اختر ايقونه \"شحن المحفظه\"، ادخل المبلغ واملا بيانات البطاقه، اكد عمليه الشحن. الرسوم: لغايه 150 دينار لكل معامله الرسوم = 3.50 دينار، اكبر من 150 الى 250 دينار لكل معامله الرسوم = 7.00 دينار، بحد اقصى معامله واحده يوميا وحتى 250 دينار.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "كيف يمكنني شحن المحفظه باستخدام البطاقه  البنكيه المقدمه عبر محفظه  Orange Money؟",
+      "ما هي رسوم استخدام هذه الخدمه؟"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_005",
+    "question": "شو خياراتي اذا خلصت حزمة الانترنت قبل ما يخلص الشهر؟",
+    "expected_answer": "بتقدر تستفيد من ترحيل المتبقي من حزمه الانترنت الاساسيه للشهر التالي. او لما تخلص حزم الانترنت بتقدر تتصفح الانترنت من غير حدود بسرعه اقل للفتره المتبقيه من اشتراكك الشهري، وبتقدر ترجع للسرعه الفعليه من خلال تجديد الاشتراك او شراء حزم انترنت اضافيه.",
+    "source_file": [
+      "help-center_mobile-lines.html",
+      "help-center_mobile-lines.html"
+    ],
+    "section": [
+      "ما هي ميزه ترحيل حزم الانترنت؟",
+      "ميزه انترنت لا محدود"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_006",
+    "question": "شو معنى التجوال الدولي، وكيف بقدر اتحكم بفاتورة بيانات التجوال تبعي؟",
+    "expected_answer": "التجوال الدولي: خدمه تسمح لك باستخدام هاتفك الخلوي خلال تواجدك خارج الاردن. للتحكم بفاتوره بيانات التجوال: سيتم تعيين حد استهلاك 500 دينار اردني، ويمكن تحديثه الى اي مبلغ بين 10 و10,000 دينار، عبر تطبيق Max it او الاتصال بالرمز *979#.",
+    "source_file": [
+      "help-center_international-roaming.html",
+      "help-center_international-roaming.html"
+    ],
+    "section": [
+      "التجوال الدولي",
+      "التحكم في فاتوره بيانات التجوال"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "hard",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_007",
+    "question": "شو الفرق بين فئة القسيمة الالكترونية وسعرها، وشو العملة المستخدمة للدفع فيها؟",
+    "expected_answer": "الفئه هي القيمه اللي بتلاقيها بحسابك لما تستبدل القسيمه من منصه معينه. اما السعر فهو سعر الفئه بالدينار الاردني.",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_orange-money.html"
+    ],
+    "section": [
+      "شو الفرق بين فئه القسيمه الالكترونيه وسعرها؟",
+      "شو هي العمله المستخدمه للدفع للقسائم الالكترونيه ؟"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_multi_chunk_008",
+    "question": "شو اعمل لو ضاع موبايلي، وكم تكلفة استبدال شريحة الخط؟",
+    "expected_answer": "يرجى الاتصال مباشره بمركز خدمات المشتركين على 0777700141 او 1441 عشان تعمل ايقاف مؤقت للمحفظه من خلال اي من معارض Orange بالمملكه، وبمجرد ما تبدل شريحه الموبايل بتقدر تتصل بمركز خدمات المشتركين او تزور احد معارضنا لترجع تفعل المحفظه. يمكنك استبدال شريحه الخط عن طريق زياره احد معارض Orange بقيمه 3 دنانير (غير شامله الضريبه)",
+    "source_file": [
+      "help-center_orange-money.html",
+      "help-center_mobile-lines.html"
+    ],
+    "section": [
+      "شو لازم اعمل لو ضاع موبايلي او انسرق؟",
+      "استبدال شريحه الخط"
+    ],
+    "language": "ar",
+    "type": "multi_chunk",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_should_refuse_001",
+    "question": "ما هي عاصمة فرنسا؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_002",
+    "question": "كيف اطبخ منسف؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_003",
+    "question": "من فاز بكأس العالم الأخير؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_004",
+    "question": "هل يدعم خط أورنج شريحة eSIM لجهاز آيفون؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_005",
+    "question": "هل يوجد عندكم خدمة انترنت منزلي 5G؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_006",
+    "question": "هل بقدر استخدم شريحة أورنج بهاتف عبر الأقمار الصناعية؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_007",
+    "question": "كم تبعد الأرض عن القمر؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "medium",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_should_refuse_008",
+    "question": "بقدر ارجع فلوسي اذا ما كنت راضي عن الخدمة بس مش بسبب احتيال؟",
+    "expected_answer": null,
+    "source_file": null,
+    "section": null,
+    "language": "ar",
+    "type": "should_refuse",
+    "difficulty": "hard",
+    "expected_behavior": "refuse"
+  },
+  {
+    "ar_id": "ar_dialect_arabizi_001",
+    "question": "شو بدي اعمل لأشحن خطي؟",
+    "expected_answer": "150: 150 اشحن خطك. لتشحن خطك او اي خط Orange اضغط *150* رقم بطاقه الشحن #",
+    "source_file": "help-center_short-codes.html",
+    "section": "150 اشحن خطك",
+    "language": "ar",
+    "type": "dialect_arabizi",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "note_to_self": "real Levantine dialect phrasing, already measured working correctly in dialect-tests.md"
+  },
+  {
+    "ar_id": "ar_dialect_arabizi_002",
+    "question": "كيف بقدر أعرف رصيدي؟",
+    "expected_answer": "155: اعرف رصيدك. لمعرفه الرصيد والحزم المتبقيه اضغط *155#",
+    "source_file": "help-center_short-codes.html",
+    "section": "اعرف رصيدك",
+    "language": "ar",
+    "type": "dialect_arabizi",
+    "difficulty": "medium",
+    "expected_behavior": "answer",
+    "note_to_self": "real Levantine dialect phrasing, already measured working correctly in dialect-tests.md"
+  },
+  {
+    "ar_id": "ar_dialect_arabizi_003",
+    "question": "شو اعمل اذا ضاع موبايلي؟",
+    "expected_answer": "يرجى الاتصال مباشره بمركز خدمات المشتركين على 0777700141 او 1441 عشان تعمل ايقاف مؤقت للمحفظه من خلال اي من معارض Orange بالمملكه.",
+    "source_file": "help-center_orange-money.html",
+    "section": "شو لازم اعمل لو ضاع موبايلي او انسرق؟",
+    "language": "ar",
+    "type": "dialect_arabizi",
+    "difficulty": "medium",
+    "expected_behavior": "answer"
+  },
+  {
+    "ar_id": "ar_dialect_arabizi_004",
+    "question": "shu el code la ma3rifat el rasid",
+    "expected_answer": "155: اعرف رصيدك. لمعرفه الرصيد والحزم المتبقيه اضغط *155#",
+    "source_file": "help-center_short-codes.html",
+    "section": "اعرف رصيدك",
+    "language": "ar",
+    "type": "dialect_arabizi",
+    "difficulty": "hard",
+    "expected_behavior": "answer",
+    "note_to_self": "Arabizi (Latin script) - this exact query was measured in dialect-tests.md at a borderline score (0.805 at the time); this is a genuinely hard case for the system, which is exactly why it belongs in the eval set"
+  }
+]

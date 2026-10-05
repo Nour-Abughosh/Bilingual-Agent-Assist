@@ -1,0 +1,23 @@
+[
+ { "pair_id": "pair_001", "en_id": "en_exact_value_007", "ar_id": "ar_exact_value_002" },
+  { "pair_id": "pair_002", "en_id": "en_simple_factual_008", "ar_id": "ar_simple_factual_009" },
+  { "pair_id": "pair_003", "en_id": "en_simple_factual_009", "ar_id": "ar_simple_factual_003" },
+  { "pair_id": "pair_004", "en_id": "en_simple_factual_010", "ar_id": "ar_simple_factual_004" },
+  { "pair_id": "pair_005", "en_id": "en_simple_factual_004", "ar_id": "ar_simple_factual_002" },
+  { "pair_id": "pair_006", "en_id": "en_exact_value_002", "ar_id": "ar_exact_value_004" },
+  { "pair_id": "pair_007", "en_id": "en_exact_value_003", "ar_id": "ar_exact_value_007" },
+  { "pair_id": "pair_008", "en_id": "en_informal_004", "ar_id": "ar_exact_value_006" },
+  { "pair_id": "pair_009", "en_id": "en_multi_chunk_001", "ar_id": "ar_multi_chunk_001" },
+  { "pair_id": "pair_010", "en_id": "en_multi_chunk_004", "ar_id": "ar_multi_chunk_003" },
+  { "pair_id": "pair_011", "en_id": "en_multi_chunk_006", "ar_id": "ar_multi_chunk_006" },
+  { "pair_id": "pair_012", "en_id": "en_multi_chunk_007", "ar_id": "ar_multi_chunk_004" },
+  { "pair_id": "pair_013", "en_id": "en_multi_chunk_008", "ar_id": "ar_multi_chunk_005" },
+  { "pair_id": "pair_014", "en_id": "en_should_refuse_001", "ar_id": "ar_should_refuse_001" },
+  { "pair_id": "pair_015", "en_id": "en_should_refuse_003", "ar_id": "ar_should_refuse_003" },
+  { "pair_id": "pair_016", "en_id": "en_should_refuse_004", "ar_id": "ar_should_refuse_006" }, 
+  { "pair_id": "pair_017", "en_id": "en_should_refuse_005", "ar_id": "ar_should_refuse_005" },
+  { "pair_id": "pair_018", "en_id": "en_should_refuse_006", "ar_id": "ar_should_refuse_004" },
+  { "pair_id": "pair_019", "en_id": "en_should_refuse_007", "ar_id": "ar_should_refuse_008" },
+  { "pair_id": "pair_020", "en_id": "en_informal_001", "ar_id": "ar_dialect_arabizi_002" }
+]
+
